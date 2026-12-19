@@ -15,9 +15,9 @@
      "auctioneer": "Encore Auctions Inc",
      "closes": "2026-12-20T12:00:00",
      "currency": "CAD",
-     "high": 18.0,
-     "price": 19.0,
-     "bids": 13,
+     "high": 19.0,
+     "price": 20.0,
+     "bids": 14,
      "first_seen": "2026-12-19T17:55:02+00:00"
     },
     {
@@ -60,9 +60,9 @@
      "auctioneer": "Encore Auctions Inc",
      "closes": "2026-12-20T12:00:00",
      "currency": "CAD",
-     "high": 16.0,
-     "price": 17.0,
-     "bids": 9,
+     "high": 35.0,
+     "price": 37.5,
+     "bids": 18,
      "first_seen": "2026-12-19T13:42:34+00:00"
     },
     {
@@ -105,9 +105,9 @@
      "auctioneer": "Encore Auctions Inc",
      "closes": "2026-12-20T12:00:00",
      "currency": "CAD",
-     "high": 130.0,
-     "price": 140.0,
-     "bids": 36,
+     "high": 150.0,
+     "price": 160.0,
+     "bids": 37,
      "first_seen": "2026-12-19T17:55:02+00:00"
     },
     {
@@ -139,6 +139,21 @@
      "price": 6.0,
      "bids": 5,
      "first_seen": "2026-12-18T19:54:20+00:00"
+    },
+    {
+     "id": "335883938",
+     "title": "AMAZON BASICS DESK ORGANIZER BUNDLE   3 PIECES",
+     "lot_number": "2803",
+     "url": "https://encoreauctions.hibid.com/lot/335883938/amazon-basics-desk-organizer-bundle-3-pieces",
+     "image": "https://cdn.hibid.com/img.axd?id=8484223807&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=GnyXBUwgxakfJAb2qvjHVYpYKAH7FIhd&h=350&w=350",
+     "auction": "Canada's Largest Auction: Sunday Mega Liquidation Event!",
+     "auctioneer": "Encore Auctions Inc",
+     "closes": "2026-12-20T12:00:00",
+     "currency": "CAD",
+     "high": 0,
+     "price": 1.0,
+     "bids": 0,
+     "first_seen": "2026-12-19T20:42:26+00:00"
     },
     {
      "id": "335885267",
@@ -231,6 +246,21 @@
      "first_seen": "2026-12-19T13:42:34+00:00"
     },
     {
+     "id": "335886054",
+     "title": "MONARCH SPECIALTIES INC. COMPUTER DESK",
+     "lot_number": "4700",
+     "url": "https://encoreauctions.hibid.com/lot/335886054/monarch-specialties-inc-computer-desk",
+     "image": "https://cdn.hibid.com/img.axd?id=8484339450&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=EtnsItb16DesWkRhHT6ePAJ5a1W4WXV0&h=350&w=350",
+     "auction": "Canada's Largest Auction: Sunday Mega Liquidation Event!",
+     "auctioneer": "Encore Auctions Inc",
+     "closes": "2026-12-20T12:00:00",
+     "currency": "CAD",
+     "high": 9.0,
+     "price": 10.0,
+     "bids": 6,
+     "first_seen": "2026-12-19T20:42:26+00:00"
+    },
+    {
      "id": "335886060",
      "title": "MONARCH SPECIALTIES INC. COMPUTER DESK",
      "lot_number": "4706",
@@ -246,6 +276,21 @@
      "first_seen": "2026-12-19T17:55:02+00:00"
     },
     {
+     "id": "335886236",
+     "title": "HEATED FOOT REST UNDER DESK, ERGO FOOT STOOL",
+     "lot_number": "4882",
+     "url": "https://encoreauctions.hibid.com/lot/335886236/heated-foot-rest-under-desk-ergo-foot-stool",
+     "image": "https://cdn.hibid.com/img.axd?id=8484861838&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=WaG8sXbWsJs9EUsE0P%2bCAjrvgE2xNH3i&h=350&w=350",
+     "auction": "Canada's Largest Auction: Sunday Mega Liquidation Event!",
+     "auctioneer": "Encore Auctions Inc",
+     "closes": "2026-12-20T12:00:00",
+     "currency": "CAD",
+     "high": 4.0,
+     "price": 5.0,
+     "bids": 4,
+     "first_seen": "2026-12-19T20:42:26+00:00"
+    },
+    {
      "id": "335886240",
      "title": "MONARCH SPECIALTIES INC. COMPUTER DESK",
      "lot_number": "4886",
@@ -259,6 +304,51 @@
      "price": 6.0,
      "bids": 5,
      "first_seen": "2026-12-19T17:55:02+00:00"
+    },
+    {
+     "id": "335886383",
+     "title": "MONARCH SPECIALTIES INC. COMPUTER DESK",
+     "lot_number": "5066",
+     "url": "https://encoreauctions.hibid.com/lot/335886383/monarch-specialties-inc-computer-desk",
+     "image": "https://cdn.hibid.com/img.axd?id=8484750882&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=srLuaCBzovUpWaol2sXEcZouGHAKRG2p&h=350&w=350",
+     "auction": "Canada's Largest Auction: Sunday Mega Liquidation Event!",
+     "auctioneer": "Encore Auctions Inc",
+     "closes": "2026-12-20T12:00:00",
+     "currency": "CAD",
+     "high": 6.0,
+     "price": 7.0,
+     "bids": 5,
+     "first_seen": "2026-12-19T20:42:26+00:00"
+    },
+    {
+     "id": "335886386",
+     "title": "MONARCH SPECIALTIES INC. COMPUTER DESK",
+     "lot_number": "5246",
+     "url": "https://encoreauctions.hibid.com/lot/335886386/monarch-specialties-inc-computer-desk",
+     "image": "https://cdn.hibid.com/img.axd?id=8484750904&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=UO6hwRkR94DZuKTCTdNvgUkxSl9cGSIg&h=350&w=350",
+     "auction": "Canada's Largest Auction: Sunday Mega Liquidation Event!",
+     "auctioneer": "Encore Auctions Inc",
+     "closes": "2026-12-20T12:00:00",
+     "currency": "CAD",
+     "high": 5.0,
+     "price": 6.0,
+     "bids": 5,
+     "first_seen": "2026-12-19T20:42:26+00:00"
+    },
+    {
+     "id": "335886390",
+     "title": "MONARCH SPECIALTIES INC. COMPUTER DESK",
+     "lot_number": "5426",
+     "url": "https://encoreauctions.hibid.com/lot/335886390/monarch-specialties-inc-computer-desk",
+     "image": "https://cdn.hibid.com/img.axd?id=8484750954&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=UO6hwRkR94AbOLjSSChfwQw9ngf2PZMv&h=350&w=350",
+     "auction": "Canada's Largest Auction: Sunday Mega Liquidation Event!",
+     "auctioneer": "Encore Auctions Inc",
+     "closes": "2026-12-20T12:00:00",
+     "currency": "CAD",
+     "high": 8.0,
+     "price": 9.0,
+     "bids": 8,
+     "first_seen": "2026-12-19T20:42:26+00:00"
     },
     {
      "id": "335886396",
@@ -285,9 +375,9 @@
      "auctioneer": "Encore Auctions Inc",
      "closes": "2026-12-20T12:00:00",
      "currency": "CAD",
-     "high": 13.0,
-     "price": 14.0,
-     "bids": 6,
+     "high": 16.0,
+     "price": 17.0,
+     "bids": 9,
      "first_seen": "2026-12-12T18:40:31+00:00"
     },
     {
@@ -304,6 +394,21 @@
      "price": 2.0,
      "bids": 1,
      "first_seen": "2026-12-19T13:42:34+00:00"
+    },
+    {
+     "id": "335886525",
+     "title": "18-INCH UNDER-DESK/CABINET MOUNT DRAWER",
+     "lot_number": "13974",
+     "url": "https://encoreauctions.hibid.com/lot/335886525/18-inch-under-desk-cabinet-mount-drawer",
+     "image": "https://cdn.hibid.com/img.axd?id=8484965276&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=pohuB0u1EQZFTiFs7O6XwCbqYoLswun5&h=350&w=350",
+     "auction": "Canada's Largest Auction: Sunday Mega Liquidation Event!",
+     "auctioneer": "Encore Auctions Inc",
+     "closes": "2026-12-20T12:00:00",
+     "currency": "CAD",
+     "high": 0,
+     "price": 1.0,
+     "bids": 0,
+     "first_seen": "2026-12-19T20:42:26+00:00"
     },
     {
      "id": "336044921",
@@ -394,6 +499,21 @@
      "price": 32.5,
      "bids": 15,
      "first_seen": "2026-12-13T23:10:41+00:00"
+    },
+    {
+     "id": "336045783",
+     "title": "HZUANERI 5-DRAWER VANITY DESK WITH MIRROR, OUT",
+     "lot_number": "5929",
+     "url": "https://encoreauctions.hibid.com/lot/336045783/hzuaneri-5-drawer-vanity-desk-with-mirror-out",
+     "image": "https://cdn.hibid.com/img.axd?id=8485228067&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=jhoG5tn1qd%2fazZ9ltanMLF2Iv8EMo89P&h=350&w=350",
+     "auction": "Canada's Largest Auction: Sunday Mega Liquidation Event!",
+     "auctioneer": "Encore Auctions Inc",
+     "closes": "2026-12-20T12:00:00",
+     "currency": "CAD",
+     "high": 47.5,
+     "price": 50.0,
+     "bids": 24,
+     "first_seen": "2026-12-19T20:42:26+00:00"
     },
     {
      "id": "336046323",
@@ -561,6 +681,51 @@
      "first_seen": "2026-12-19T13:42:34+00:00"
     },
     {
+     "id": "336049323",
+     "title": "VASAGLE VANITY DESK, MIRROR & LIGHTS, 2 DRAWER",
+     "lot_number": "8617",
+     "url": "https://encoreauctions.hibid.com/lot/336049323/vasagle-vanity-desk-mirror-lights-2-drawer",
+     "image": "https://cdn.hibid.com/img.axd?id=8485224650&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=5fdSwTou67ufLubLtyFZT8YEYBmEwPPb&h=350&w=350",
+     "auction": "Canada's Largest Auction: Sunday Mega Liquidation Event!",
+     "auctioneer": "Encore Auctions Inc",
+     "closes": "2026-12-20T12:00:00",
+     "currency": "CAD",
+     "high": 35.0,
+     "price": 37.5,
+     "bids": 4,
+     "first_seen": "2026-12-19T20:42:26+00:00"
+    },
+    {
+     "id": "336049633",
+     "title": "QLLY 28-INCH ADJUSTABLE WHITE METAL DESK LEGS",
+     "lot_number": "8927",
+     "url": "https://encoreauctions.hibid.com/lot/336049633/qlly-28-inch-adjustable-white-metal-desk-legs",
+     "image": "https://cdn.hibid.com/img.axd?id=8484802437&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=kgeGcAxfD8kwfZni0bCRCtF0tSHMDgIL&h=350&w=350",
+     "auction": "Canada's Largest Auction: Sunday Mega Liquidation Event!",
+     "auctioneer": "Encore Auctions Inc",
+     "closes": "2026-12-20T12:00:00",
+     "currency": "CAD",
+     "high": 1.0,
+     "price": 2.0,
+     "bids": 1,
+     "first_seen": "2026-12-19T20:42:26+00:00"
+    },
+    {
+     "id": "336049793",
+     "title": "VEVOR 30-INCH ADJUSTABLE HEAVY-DUTY DESK LEGS",
+     "lot_number": "9078",
+     "url": "https://encoreauctions.hibid.com/lot/336049793/vevor-30-inch-adjustable-heavy-duty-desk-legs",
+     "image": "https://cdn.hibid.com/img.axd?id=8484746767&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=K1UK%2bS2thiQ8iINBPUoYgPj1YSkpL0xG&h=350&w=350",
+     "auction": "Canada's Largest Auction: Sunday Mega Liquidation Event!",
+     "auctioneer": "Encore Auctions Inc",
+     "closes": "2026-12-20T12:00:00",
+     "currency": "CAD",
+     "high": 1.0,
+     "price": 2.0,
+     "bids": 1,
+     "first_seen": "2026-12-19T20:42:26+00:00"
+    },
+    {
      "id": "336049817",
      "title": "VEVOR 30-INCH ADJUSTABLE HEAVY-DUTY DESK LEGS",
      "lot_number": "9085",
@@ -591,6 +756,21 @@
      "first_seen": "2026-12-19T13:42:34+00:00"
     },
     {
+     "id": "336234334",
+     "title": "CUBICUBI ELECTRIC STANDING DESK 48X24, WHITE",
+     "lot_number": "9626",
+     "url": "https://encoreauctions.hibid.com/lot/336234334/cubicubi-electric-standing-desk-48x24-white",
+     "image": "https://cdn.hibid.com/img.axd?id=8485193810&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=5CMZxk2Q03tIwIIhidgqJYpN9GiXh184&h=350&w=350",
+     "auction": "Canada's Largest Auction: Sunday Mega Liquidation Event!",
+     "auctioneer": "Encore Auctions Inc",
+     "closes": "2026-12-20T12:00:00",
+     "currency": "CAD",
+     "high": 3.0,
+     "price": 4.0,
+     "bids": 4,
+     "first_seen": "2026-12-19T20:42:26+00:00"
+    },
+    {
      "id": "336234650",
      "title": "31-INCH WHITE DESK WITH 3 DRAWERS & OUTLETS",
      "lot_number": "9960",
@@ -600,9 +780,9 @@
      "auctioneer": "Encore Auctions Inc",
      "closes": "2026-12-20T12:00:00",
      "currency": "CAD",
-     "high": 3.0,
-     "price": 4.0,
-     "bids": 3,
+     "high": 11.0,
+     "price": 12.0,
+     "bids": 4,
      "first_seen": "2026-12-19T13:42:34+00:00"
     },
     {
@@ -619,6 +799,21 @@
      "price": 4.0,
      "bids": 2,
      "first_seen": "2026-12-15T07:57:52+00:00"
+    },
+    {
+     "id": "336234900",
+     "title": "CHOOCHOO 40-INCH COMPUTER DESK & OUTLETS",
+     "lot_number": "10217",
+     "url": "https://encoreauctions.hibid.com/lot/336234900/choochoo-40-inch-computer-desk-outlets",
+     "image": "https://cdn.hibid.com/img.axd?id=8485160911&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=W1DOT%2fGSGjyOwMHS7BjrD%2bFQNizw6ggB&h=350&w=350",
+     "auction": "Canada's Largest Auction: Sunday Mega Liquidation Event!",
+     "auctioneer": "Encore Auctions Inc",
+     "closes": "2026-12-20T12:00:00",
+     "currency": "CAD",
+     "high": 0,
+     "price": 1.0,
+     "bids": 0,
+     "first_seen": "2026-12-19T20:42:26+00:00"
     },
     {
      "id": "336235540",
@@ -711,6 +906,36 @@
      "first_seen": "2026-12-19T17:55:02+00:00"
     },
     {
+     "id": "336236055",
+     "title": "ACOUSTIC DESK DIVIDER 48X23 CLAMP-ON",
+     "lot_number": "11307",
+     "url": "https://encoreauctions.hibid.com/lot/336236055/acoustic-desk-divider-48x23-clamp-on",
+     "image": "https://cdn.hibid.com/img.axd?id=8485019982&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=QiRO94BVKeL1iTPuL%2f%2fC%2b51DjKw3sv%2bk&h=350&w=350",
+     "auction": "Canada's Largest Auction: Sunday Mega Liquidation Event!",
+     "auctioneer": "Encore Auctions Inc",
+     "closes": "2026-12-20T12:00:00",
+     "currency": "CAD",
+     "high": 0,
+     "price": 1.0,
+     "bids": 0,
+     "first_seen": "2026-12-19T20:42:26+00:00"
+    },
+    {
+     "id": "336236081",
+     "title": "CLAMP-ON ACOUSTIC DESK DIVIDER, 48 X 23 INCH",
+     "lot_number": "11328",
+     "url": "https://encoreauctions.hibid.com/lot/336236081/clamp-on-acoustic-desk-divider-48-x-23-inch",
+     "image": "https://cdn.hibid.com/img.axd?id=8485020013&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=fkY0FaBo32XnleggkZ78WsYDJwzlIeLB&h=350&w=350",
+     "auction": "Canada's Largest Auction: Sunday Mega Liquidation Event!",
+     "auctioneer": "Encore Auctions Inc",
+     "closes": "2026-12-20T12:00:00",
+     "currency": "CAD",
+     "high": 0,
+     "price": 1.0,
+     "bids": 0,
+     "first_seen": "2026-12-19T20:42:26+00:00"
+    },
+    {
      "id": "336236177",
      "title": "AMAZON BASICS AIR CIRCULATOR FAN, DESK",
      "lot_number": "11427",
@@ -741,6 +966,21 @@
      "first_seen": "2026-12-19T13:42:34+00:00"
     },
     {
+     "id": "336236349",
+     "title": "ACOUSTIC DESK DIVIDER 48X23 CLAMP-ON",
+     "lot_number": "11604",
+     "url": "https://encoreauctions.hibid.com/lot/336236349/acoustic-desk-divider-48x23-clamp-on",
+     "image": "https://cdn.hibid.com/img.axd?id=8485020405&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=0aROT6YZldcKGvwu%2b%2bCyiwNgHCjpHg%2bo&h=350&w=350",
+     "auction": "Canada's Largest Auction: Sunday Mega Liquidation Event!",
+     "auctioneer": "Encore Auctions Inc",
+     "closes": "2026-12-20T12:00:00",
+     "currency": "CAD",
+     "high": 0,
+     "price": 1.0,
+     "bids": 0,
+     "first_seen": "2026-12-19T20:42:26+00:00"
+    },
+    {
      "id": "336236496",
      "title": "ACOUSTIC DESK DIVIDER 48X23 CLAMP-ON",
      "lot_number": "11754",
@@ -765,9 +1005,9 @@
      "auctioneer": "Encore Auctions Inc",
      "closes": "2026-12-20T12:00:00",
      "currency": "CAD",
-     "high": 0,
-     "price": 1.0,
-     "bids": 0,
+     "high": 1.0,
+     "price": 2.0,
+     "bids": 1,
      "first_seen": "2026-12-19T07:51:21+00:00"
     },
     {
@@ -780,9 +1020,9 @@
      "auctioneer": "Encore Auctions Inc",
      "closes": "2026-12-20T12:00:00",
      "currency": "CAD",
-     "high": 4.0,
-     "price": 5.0,
-     "bids": 4,
+     "high": 5.0,
+     "price": 6.0,
+     "bids": 5,
      "first_seen": "2026-12-15T07:57:52+00:00"
     },
     {
@@ -799,6 +1039,21 @@
      "price": 17.0,
      "bids": 15,
      "first_seen": "2026-12-17T15:29:36+00:00"
+    },
+    {
+     "id": "336237941",
+     "title": "VIVO 32\" DESK CONVERTER WITH DUAL MONITOR STAN",
+     "lot_number": "12934",
+     "url": "https://encoreauctions.hibid.com/lot/336237941/vivo-32-desk-converter-with-dual-monitor-stan",
+     "image": "https://cdn.hibid.com/img.axd?id=8485191357&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=z%2fMkFc0A3GyT7HmiossZr4LvKAxcyPVV&h=350&w=350",
+     "auction": "Canada's Largest Auction: Sunday Mega Liquidation Event!",
+     "auctioneer": "Encore Auctions Inc",
+     "closes": "2026-12-20T12:00:00",
+     "currency": "CAD",
+     "high": 3.0,
+     "price": 4.0,
+     "bids": 2,
+     "first_seen": "2026-12-19T20:42:26+00:00"
     },
     {
      "id": "336238248",
@@ -859,6 +1114,21 @@
      "price": 3.0,
      "bids": 3,
      "first_seen": "2026-12-19T17:55:02+00:00"
+    },
+    {
+     "id": "336238823",
+     "title": "MONARCH SPECIALTIES COMPUTER DESK, L-SHAPE, BR",
+     "lot_number": "13670",
+     "url": "https://encoreauctions.hibid.com/lot/336238823/monarch-specialties-computer-desk-l-shape-br",
+     "image": "https://cdn.hibid.com/img.axd?id=8484752203&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=HscJ%2bHbGgBIMqlC68rLsqJQToLpF6A%2fP&h=350&w=350",
+     "auction": "Canada's Largest Auction: Sunday Mega Liquidation Event!",
+     "auctioneer": "Encore Auctions Inc",
+     "closes": "2026-12-20T12:00:00",
+     "currency": "CAD",
+     "high": 2.0,
+     "price": 3.0,
+     "bids": 2,
+     "first_seen": "2026-12-19T20:42:26+00:00"
     },
     {
      "id": "336384798",
@@ -945,9 +1215,9 @@
      "auctioneer": "Encore Auctions Inc",
      "closes": "2026-12-20T12:00:00",
      "currency": "CAD",
-     "high": 37.5,
-     "price": 40.0,
-     "bids": 21,
+     "high": 40.0,
+     "price": 42.5,
+     "bids": 22,
      "first_seen": "2026-12-19T17:55:02+00:00"
     },
     {
@@ -964,6 +1234,66 @@
      "price": 4.0,
      "bids": 3,
      "first_seen": "2026-12-19T17:55:02+00:00"
+    },
+    {
+     "id": "336388242",
+     "title": "LITTLE TREE 2-PERSON DESK, 78.7\" OAK & WHITE",
+     "lot_number": "18846",
+     "url": "https://encoreauctions.hibid.com/lot/336388242/little-tree-2-person-desk-78-7-oak-white",
+     "image": "https://cdn.hibid.com/img.axd?id=8485201954&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=tGIin5GHTrej5BIwtGFEhm4J%2fFQXHlN4&h=350&w=350",
+     "auction": "Canada's Largest Auction: Sunday Mega Liquidation Event!",
+     "auctioneer": "Encore Auctions Inc",
+     "closes": "2026-12-20T12:00:00",
+     "currency": "CAD",
+     "high": 1.0,
+     "price": 2.0,
+     "bids": 1,
+     "first_seen": "2026-12-19T20:42:26+00:00"
+    },
+    {
+     "id": "336388652",
+     "title": "AVIATION ALUMINUM DESK WITH SHELF & DRAWER",
+     "lot_number": "19256",
+     "url": "https://encoreauctions.hibid.com/lot/336388652/aviation-aluminum-desk-with-shelf-drawer",
+     "image": "https://cdn.hibid.com/img.axd?id=8485261539&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=8XnlN2EVdxscUZfKLF2%2bliAyYRIIDoP%2f&h=350&w=350",
+     "auction": "Canada's Largest Auction: Sunday Mega Liquidation Event!",
+     "auctioneer": "Encore Auctions Inc",
+     "closes": "2026-12-20T12:00:00",
+     "currency": "CAD",
+     "high": 6.0,
+     "price": 7.0,
+     "bids": 6,
+     "first_seen": "2026-12-19T20:42:26+00:00"
+    },
+    {
+     "id": "336389221",
+     "title": "8-NOTE DIATONIC METAL DESK BELLS",
+     "lot_number": "19825",
+     "url": "https://encoreauctions.hibid.com/lot/336389221/8-note-diatonic-metal-desk-bells",
+     "image": "https://cdn.hibid.com/img.axd?id=8484685356&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=w1hJ7B6EnsU3dHUf9FDNVUsiTQy1Y%2bpj&h=350&w=350",
+     "auction": "Canada's Largest Auction: Sunday Mega Liquidation Event!",
+     "auctioneer": "Encore Auctions Inc",
+     "closes": "2026-12-20T12:00:00",
+     "currency": "CAD",
+     "high": 1.0,
+     "price": 2.0,
+     "bids": 1,
+     "first_seen": "2026-12-19T20:42:26+00:00"
+    },
+    {
+     "id": "336493359",
+     "title": "VIVO CLAMP-ON PC DESK MOUNT, HOLDS 22 LBS",
+     "lot_number": "20516",
+     "url": "https://encoreauctions.hibid.com/lot/336493359/vivo-clamp-on-pc-desk-mount-holds-22-lbs",
+     "image": "https://cdn.hibid.com/img.axd?id=8484785169&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=MYddDUCNcskt8giXc1n8hOi3n5C7lj51&h=350&w=350",
+     "auction": "Canada's Largest Auction: Sunday Mega Liquidation Event!",
+     "auctioneer": "Encore Auctions Inc",
+     "closes": "2026-12-20T12:00:00",
+     "currency": "CAD",
+     "high": 0,
+     "price": 1.0,
+     "bids": 0,
+     "first_seen": "2026-12-19T20:42:26+00:00"
     },
     {
      "id": "336494192",
@@ -994,6 +1324,21 @@
      "price": 2.0,
      "bids": 1,
      "first_seen": "2026-12-17T02:37:11+00:00"
+    },
+    {
+     "id": "336495274",
+     "title": "ERGEAR DUAL MONITOR DESK MOUNT, 2X32\" EGCM1",
+     "lot_number": "21599",
+     "url": "https://encoreauctions.hibid.com/lot/336495274/ergear-dual-monitor-desk-mount-2x32-egcm1",
+     "image": "https://cdn.hibid.com/img.axd?id=8484790220&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=F4HcPjXYiwIxGLF8BKOVY8DJbnxdiFpd&h=350&w=350",
+     "auction": "Canada's Largest Auction: Sunday Mega Liquidation Event!",
+     "auctioneer": "Encore Auctions Inc",
+     "closes": "2026-12-20T12:00:00",
+     "currency": "CAD",
+     "high": 0,
+     "price": 1.0,
+     "bids": 0,
+     "first_seen": "2026-12-19T20:42:26+00:00"
     },
     {
      "id": "336495818",
@@ -1131,6 +1476,21 @@
      "first_seen": "2026-12-19T13:42:34+00:00"
     },
     {
+     "id": "336498132",
+     "title": "UXCELL 290X110MM DESK CABLE HOLE COVER, SILVER",
+     "lot_number": "23786",
+     "url": "https://encoreauctions.hibid.com/lot/336498132/uxcell-290x110mm-desk-cable-hole-cover-silver",
+     "image": "https://cdn.hibid.com/img.axd?id=8484769918&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=byMY2RSdiJEslOoIGCybU%2fVcjXuso50z&h=350&w=350",
+     "auction": "Canada's Largest Auction: Sunday Mega Liquidation Event!",
+     "auctioneer": "Encore Auctions Inc",
+     "closes": "2026-12-20T12:00:00",
+     "currency": "CAD",
+     "high": 0,
+     "price": 1.0,
+     "bids": 0,
+     "first_seen": "2026-12-19T20:42:26+00:00"
+    },
+    {
      "id": "336498160",
      "title": "UXCELL 290X110MM DESK CABLE HOLE COVER, SILVER",
      "lot_number": "23814",
@@ -1260,9 +1620,9 @@
      "auctioneer": "Encore Auctions Inc",
      "closes": "2026-12-20T12:00:00",
      "currency": "CAD",
-     "high": 1.0,
-     "price": 2.0,
-     "bids": 1,
+     "high": 2.0,
+     "price": 3.0,
+     "bids": 2,
      "first_seen": "2026-12-19T13:42:34+00:00"
     },
     {
@@ -1680,9 +2040,9 @@
      "auctioneer": "Encore Auctions Inc",
      "closes": "2027-01-01T12:00:00",
      "currency": "CAD",
-     "high": 0,
-     "price": 1.0,
-     "bids": 0,
+     "high": 1.0,
+     "price": 2.0,
+     "bids": 1,
      "first_seen": "2026-12-19T17:55:02+00:00"
     },
     {
@@ -1884,9 +2244,9 @@
      "auctioneer": "Encore Auctions Inc",
      "closes": "2026-12-20T12:00:00",
      "currency": "CAD",
-     "high": 21.0,
-     "price": 22.0,
-     "bids": 14,
+     "high": 22.0,
+     "price": 23.0,
+     "bids": 15,
      "first_seen": "2026-12-12T18:40:31+00:00"
     },
     {
@@ -2055,6 +2415,21 @@
      "first_seen": "2026-12-18T23:14:11+00:00"
     },
     {
+     "id": "335884993",
+     "title": "CORSAIR SABRE V3 PRO WIRELESS FPS GAMING MOUSE",
+     "lot_number": "3677",
+     "url": "https://encoreauctions.hibid.com/lot/335884993/corsair-sabre-v3-pro-wireless-fps-gaming-mouse",
+     "image": "https://cdn.hibid.com/img.axd?id=8484283771&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=ywLxPm4IIVqnFNYym0eOQBiYiiduvFbQ&h=350&w=350",
+     "auction": "Canada's Largest Auction: Sunday Mega Liquidation Event!",
+     "auctioneer": "Encore Auctions Inc",
+     "closes": "2026-12-20T12:00:00",
+     "currency": "CAD",
+     "high": 0,
+     "price": 1.0,
+     "bids": 0,
+     "first_seen": "2026-12-19T20:42:26+00:00"
+    },
+    {
      "id": "335885116",
      "title": "LOGITECH G PRO X3 SUPERSTRIKE GAMING MOUSE",
      "lot_number": "3762",
@@ -2064,9 +2439,9 @@
      "auctioneer": "Encore Auctions Inc",
      "closes": "2026-12-20T12:00:00",
      "currency": "CAD",
-     "high": 70.0,
-     "price": 72.5,
-     "bids": 18,
+     "high": 80.0,
+     "price": 82.5,
+     "bids": 20,
      "first_seen": "2026-12-18T02:32:47+00:00"
     },
     {
@@ -2156,7 +2531,7 @@
      "currency": "CAD",
      "high": 2.0,
      "price": 3.0,
-     "bids": 2,
+     "bids": 3,
      "first_seen": "2026-12-12T18:40:31+00:00"
     },
     {
@@ -2205,6 +2580,21 @@
      "first_seen": "2026-12-13T23:10:41+00:00"
     },
     {
+     "id": "336045116",
+     "title": "WOMANS SIZE SMALL DISNEY WOMEN'S MICKEY MOUSE JERS",
+     "lot_number": "5247",
+     "url": "https://encoreauctions.hibid.com/lot/336045116/womans-size-small-disney-women-s-mickey-mouse-jers",
+     "image": "https://cdn.hibid.com/img.axd?id=8484703464&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=65PSk1Kqhu48t%2f51tAxrTPzbNPIXw1sE&h=350&w=350",
+     "auction": "Canada's Largest Auction: Sunday Mega Liquidation Event!",
+     "auctioneer": "Encore Auctions Inc",
+     "closes": "2026-12-20T12:00:00",
+     "currency": "CAD",
+     "high": 6.0,
+     "price": 7.0,
+     "bids": 6,
+     "first_seen": "2026-12-19T20:42:26+00:00"
+    },
+    {
      "id": "336045606",
      "title": "APPLE MAGIC MOUSE - WHITE MULTI-TOUCH SURFACE",
      "lot_number": "5749",
@@ -2248,6 +2638,21 @@
      "price": 1.0,
      "bids": 0,
      "first_seen": "2026-12-13T23:10:41+00:00"
+    },
+    {
+     "id": "336046794",
+     "title": "RAZER BASILISK V3 PRO WIRELESS GAMING MOUSE",
+     "lot_number": "6724",
+     "url": "https://encoreauctions.hibid.com/lot/336046794/razer-basilisk-v3-pro-wireless-gaming-mouse",
+     "image": "https://cdn.hibid.com/img.axd?id=8485072773&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=xIHWLdAxL3a3%2fi66H%2f2aqUHeGh78FEJq&h=350&w=350",
+     "auction": "Canada's Largest Auction: Sunday Mega Liquidation Event!",
+     "auctioneer": "Encore Auctions Inc",
+     "closes": "2026-12-20T12:00:00",
+     "currency": "CAD",
+     "high": 1.0,
+     "price": 2.0,
+     "bids": 1,
+     "first_seen": "2026-12-19T20:42:26+00:00"
     },
     {
      "id": "336047061",
@@ -2334,9 +2739,9 @@
      "auctioneer": "Encore Auctions Inc",
      "closes": "2026-12-20T12:00:00",
      "currency": "CAD",
-     "high": 6.0,
-     "price": 7.0,
-     "bids": 6,
+     "high": 7.0,
+     "price": 8.0,
+     "bids": 7,
      "first_seen": "2026-12-18T23:14:11+00:00"
     },
     {
@@ -2475,6 +2880,21 @@
      "first_seen": "2026-12-19T13:42:34+00:00"
     },
     {
+     "id": "336049198",
+     "title": "RAZER OROCHI V2 WIRELESS MOUSE, 950H BATTERY",
+     "lot_number": "8492",
+     "url": "https://encoreauctions.hibid.com/lot/336049198/razer-orochi-v2-wireless-mouse-950h-battery",
+     "image": "https://cdn.hibid.com/img.axd?id=8484740252&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=l%2b0a%2bBN1HTgOYzBUusDNv%2bXHxfk7n%2bhs&h=350&w=350",
+     "auction": "Canada's Largest Auction: Sunday Mega Liquidation Event!",
+     "auctioneer": "Encore Auctions Inc",
+     "closes": "2026-12-20T12:00:00",
+     "currency": "CAD",
+     "high": 0,
+     "price": 1.0,
+     "bids": 0,
+     "first_seen": "2026-12-19T20:42:26+00:00"
+    },
+    {
      "id": "336049206",
      "title": "LOGITECH MK540 WIRELESS KEYBOARD & MOUSE",
      "lot_number": "8500",
@@ -2488,6 +2908,21 @@
      "price": 2.0,
      "bids": 1,
      "first_seen": "2026-12-13T23:10:41+00:00"
+    },
+    {
+     "id": "336049352",
+     "title": "RAZER DEATHADDER ESSENTIAL GAMING MOUSE 6400 D",
+     "lot_number": "8646",
+     "url": "https://encoreauctions.hibid.com/lot/336049352/razer-deathadder-essential-gaming-mouse-6400-d",
+     "image": "https://cdn.hibid.com/img.axd?id=8484619929&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=Pwgyze642LMVOJywpWM7f1ekG20XvqYh&h=350&w=350",
+     "auction": "Canada's Largest Auction: Sunday Mega Liquidation Event!",
+     "auctioneer": "Encore Auctions Inc",
+     "closes": "2026-12-20T12:00:00",
+     "currency": "CAD",
+     "high": 3.0,
+     "price": 4.0,
+     "bids": 2,
+     "first_seen": "2026-12-19T20:42:26+00:00"
     },
     {
      "id": "336049364",
@@ -2518,6 +2953,21 @@
      "price": 1.0,
      "bids": 0,
      "first_seen": "2026-12-13T23:10:41+00:00"
+    },
+    {
+     "id": "336049474",
+     "title": "LOGITECH M310 FULL SIZE 2.4 GHZ WIRELESS MOUSE",
+     "lot_number": "8768",
+     "url": "https://encoreauctions.hibid.com/lot/336049474/logitech-m310-full-size-2-4-ghz-wireless-mouse",
+     "image": "https://cdn.hibid.com/img.axd?id=8484644790&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=1ufHX5F6iE%2fMuk3Ndtf5iJdRA7LJNyjk&h=350&w=350",
+     "auction": "Canada's Largest Auction: Sunday Mega Liquidation Event!",
+     "auctioneer": "Encore Auctions Inc",
+     "closes": "2026-12-20T12:00:00",
+     "currency": "CAD",
+     "high": 1.0,
+     "price": 2.0,
+     "bids": 1,
+     "first_seen": "2026-12-19T20:42:26+00:00"
     },
     {
      "id": "336049526",
@@ -2610,6 +3060,21 @@
      "first_seen": "2026-12-15T07:57:52+00:00"
     },
     {
+     "id": "336234428",
+     "title": "APPLE MAGIC MOUSE - WHITE MULTI-TOUCH SURFACE",
+     "lot_number": "9726",
+     "url": "https://encoreauctions.hibid.com/lot/336234428/apple-magic-mouse-white-multi-touch-surface",
+     "image": "https://cdn.hibid.com/img.axd?id=8484963274&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=UTu1pxX6oShepGHpkXkmvNW9m%2bY3GZte&h=350&w=350",
+     "auction": "Canada's Largest Auction: Sunday Mega Liquidation Event!",
+     "auctioneer": "Encore Auctions Inc",
+     "closes": "2026-12-20T12:00:00",
+     "currency": "CAD",
+     "high": 6.0,
+     "price": 7.0,
+     "bids": 6,
+     "first_seen": "2026-12-19T20:42:26+00:00"
+    },
+    {
      "id": "336234701",
      "title": "LOGITECH G305 LIGHTSPEED MOUSE, HERO 12K SENSO",
      "lot_number": "10012",
@@ -2623,6 +3088,21 @@
      "price": 2.0,
      "bids": 1,
      "first_seen": "2026-12-19T13:42:34+00:00"
+    },
+    {
+     "id": "336234912",
+     "title": "RAZER DEATHADDER V4 PRO WIRELESS MOUSE, 8K POL",
+     "lot_number": "10230",
+     "url": "https://encoreauctions.hibid.com/lot/336234912/razer-deathadder-v4-pro-wireless-mouse-8k-pol",
+     "image": "https://cdn.hibid.com/img.axd?id=8485212434&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=3K4SW3ZHGA8hwChuiFvKWCxTBpg4z2Jx&h=350&w=350",
+     "auction": "Canada's Largest Auction: Sunday Mega Liquidation Event!",
+     "auctioneer": "Encore Auctions Inc",
+     "closes": "2026-12-20T12:00:00",
+     "currency": "CAD",
+     "high": 32.5,
+     "price": 35.0,
+     "bids": 10,
+     "first_seen": "2026-12-19T20:42:26+00:00"
     },
     {
      "id": "336234944",
@@ -2805,6 +3285,36 @@
      "first_seen": "2026-12-18T23:14:11+00:00"
     },
     {
+     "id": "336236641",
+     "title": "CUTE CAT WIRELESS MOUSE, 2.4G, PINK CANDY COLO",
+     "lot_number": "11904",
+     "url": "https://encoreauctions.hibid.com/lot/336236641/cute-cat-wireless-mouse-2-4g-pink-candy-colo",
+     "image": "https://cdn.hibid.com/img.axd?id=8484554799&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=5UKJWztlu1Adp6tOmHmjPcy8aLrTDgfD&h=350&w=350",
+     "auction": "Canada's Largest Auction: Sunday Mega Liquidation Event!",
+     "auctioneer": "Encore Auctions Inc",
+     "closes": "2026-12-20T12:00:00",
+     "currency": "CAD",
+     "high": 1.0,
+     "price": 2.0,
+     "bids": 1,
+     "first_seen": "2026-12-19T20:42:26+00:00"
+    },
+    {
+     "id": "336236663",
+     "title": "RAZER BASILISK V3 PRO WIRELESS GAMING MOUSE",
+     "lot_number": "11926",
+     "url": "https://encoreauctions.hibid.com/lot/336236663/razer-basilisk-v3-pro-wireless-gaming-mouse",
+     "image": "https://cdn.hibid.com/img.axd?id=8485054899&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=cArgshpiEm7c9EnINXgvGPadoXCOAh5Q&h=350&w=350",
+     "auction": "Canada's Largest Auction: Sunday Mega Liquidation Event!",
+     "auctioneer": "Encore Auctions Inc",
+     "closes": "2026-12-20T12:00:00",
+     "currency": "CAD",
+     "high": 4.0,
+     "price": 5.0,
+     "bids": 4,
+     "first_seen": "2026-12-19T20:42:26+00:00"
+    },
+    {
      "id": "336236741",
      "title": "RAZER BASILISK V3 X WIRELESS GAMING MOUSE, BLACK",
      "lot_number": "12007",
@@ -2829,9 +3339,9 @@
      "auctioneer": "Encore Auctions Inc",
      "closes": "2026-12-20T12:00:00",
      "currency": "CAD",
-     "high": 2.0,
-     "price": 3.0,
-     "bids": 2,
+     "high": 3.0,
+     "price": 4.0,
+     "bids": 3,
      "first_seen": "2026-12-15T07:57:52+00:00"
     },
     {
@@ -2923,6 +3433,21 @@
      "price": 37.5,
      "bids": 9,
      "first_seen": "2026-12-15T07:57:52+00:00"
+    },
+    {
+     "id": "336237544",
+     "title": "GLORIOUS MODEL O WIRELESS GAMING MOUSE (BLACK)",
+     "lot_number": "12808",
+     "url": "https://encoreauctions.hibid.com/lot/336237544/glorious-model-o-wireless-gaming-mouse-black",
+     "image": "https://cdn.hibid.com/img.axd?id=8485030941&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=KwL%2bNUg3V9OhjNQEdm9QhSu5ew1SlduB&h=350&w=350",
+     "auction": "Canada's Largest Auction: Sunday Mega Liquidation Event!",
+     "auctioneer": "Encore Auctions Inc",
+     "closes": "2026-12-20T12:00:00",
+     "currency": "CAD",
+     "high": 2.0,
+     "price": 3.0,
+     "bids": 2,
+     "first_seen": "2026-12-19T20:42:26+00:00"
     },
     {
      "id": "336237938",
@@ -3039,9 +3564,9 @@
      "auctioneer": "Encore Auctions Inc",
      "closes": "2026-12-20T12:00:00",
      "currency": "CAD",
-     "high": 13.0,
-     "price": 14.0,
-     "bids": 12,
+     "high": 15.0,
+     "price": 16.0,
+     "bids": 13,
      "first_seen": "2026-12-19T13:42:34+00:00"
     },
     {
@@ -3069,9 +3594,9 @@
      "auctioneer": "Encore Auctions Inc",
      "closes": "2026-12-20T12:00:00",
      "currency": "CAD",
-     "high": 0,
-     "price": 1.0,
-     "bids": 0,
+     "high": 1.0,
+     "price": 2.0,
+     "bids": 1,
      "first_seen": "2026-12-15T07:57:52+00:00"
     },
     {
@@ -3088,6 +3613,21 @@
      "price": 1.0,
      "bids": 0,
      "first_seen": "2026-12-18T23:14:11+00:00"
+    },
+    {
+     "id": "336239389",
+     "title": "LOGITECH WAVE KEYS & LIFT MOUSE ERGONOMIC COMB",
+     "lot_number": "14609",
+     "url": "https://encoreauctions.hibid.com/lot/336239389/logitech-wave-keys-lift-mouse-ergonomic-comb",
+     "image": "https://cdn.hibid.com/img.axd?id=8485122098&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=aI92kOIqUMMPyFKMXJwDTlz%2bJizVMtuv&h=350&w=350",
+     "auction": "Canada's Largest Auction: Sunday Mega Liquidation Event!",
+     "auctioneer": "Encore Auctions Inc",
+     "closes": "2026-12-20T12:00:00",
+     "currency": "CAD",
+     "high": 0,
+     "price": 1.0,
+     "bids": 0,
+     "first_seen": "2026-12-19T20:42:26+00:00"
     },
     {
      "id": "336239394",
@@ -3204,9 +3744,9 @@
      "auctioneer": "Encore Auctions Inc",
      "closes": "2026-12-20T12:00:00",
      "currency": "CAD",
-     "high": 0,
-     "price": 1.0,
-     "bids": 0,
+     "high": 1.0,
+     "price": 2.0,
+     "bids": 1,
      "first_seen": "2026-12-18T23:14:11+00:00"
     },
     {
@@ -3324,9 +3864,9 @@
      "auctioneer": "Encore Auctions Inc",
      "closes": "2026-12-20T12:00:00",
      "currency": "CAD",
-     "high": 2.0,
-     "price": 3.0,
-     "bids": 2,
+     "high": 3.0,
+     "price": 4.0,
+     "bids": 3,
      "first_seen": "2026-12-19T13:42:34+00:00"
     },
     {
@@ -3343,6 +3883,21 @@
      "price": 1.0,
      "bids": 0,
      "first_seen": "2026-12-19T13:42:34+00:00"
+    },
+    {
+     "id": "336386769",
+     "title": "LOGITECH G PRO X2 WIRELESS GAMING MOUSE BLACK",
+     "lot_number": "17439",
+     "url": "https://encoreauctions.hibid.com/lot/336386769/logitech-g-pro-x2-wireless-gaming-mouse-black",
+     "image": "https://cdn.hibid.com/img.axd?id=8485208562&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=2hmYp%2fKXfRWt33UKBZm07ldLPpQUOl3l&h=350&w=350",
+     "auction": "Canada's Largest Auction: Sunday Mega Liquidation Event!",
+     "auctioneer": "Encore Auctions Inc",
+     "closes": "2026-12-20T12:00:00",
+     "currency": "CAD",
+     "high": 21.0,
+     "price": 22.0,
+     "bids": 5,
+     "first_seen": "2026-12-19T20:42:26+00:00"
     },
     {
      "id": "336386792",
@@ -3405,6 +3960,21 @@
      "first_seen": "2026-12-16T14:43:01+00:00"
     },
     {
+     "id": "336386906",
+     "title": "BLACK+DECKER MOUSE 1.2A DETAIL SANDER (BDEMS60",
+     "lot_number": "17576",
+     "url": "https://encoreauctions.hibid.com/lot/336386906/black-decker-mouse-1-2a-detail-sander-bdems60",
+     "image": "https://cdn.hibid.com/img.axd?id=8484688367&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=SSE6LJ9FWCTzWcGvXgufOnZ5GNqDFgjp&h=350&w=350",
+     "auction": "Canada's Largest Auction: Sunday Mega Liquidation Event!",
+     "auctioneer": "Encore Auctions Inc",
+     "closes": "2026-12-20T12:00:00",
+     "currency": "CAD",
+     "high": 1.0,
+     "price": 2.0,
+     "bids": 1,
+     "first_seen": "2026-12-19T20:42:26+00:00"
+    },
+    {
      "id": "336387196",
      "title": "STEELSERIES SENSEI PRO WIRELESS MOUSE - BLACK",
      "lot_number": "17866",
@@ -3418,6 +3988,21 @@
      "price": 2.0,
      "bids": 1,
      "first_seen": "2026-12-16T14:43:01+00:00"
+    },
+    {
+     "id": "336387270",
+     "title": "CORSAIR SABRE V3 PRO WIRELESS FPS GAMING MOUSE",
+     "lot_number": "17940",
+     "url": "https://encoreauctions.hibid.com/lot/336387270/corsair-sabre-v3-pro-wireless-fps-gaming-mouse",
+     "image": "https://cdn.hibid.com/img.axd?id=8485222162&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=XThRlYGW3EAmQEScyRUX2ltpQmUzfjFQ&h=350&w=350",
+     "auction": "Canada's Largest Auction: Sunday Mega Liquidation Event!",
+     "auctioneer": "Encore Auctions Inc",
+     "closes": "2026-12-20T12:00:00",
+     "currency": "CAD",
+     "high": 1.0,
+     "price": 2.0,
+     "bids": 1,
+     "first_seen": "2026-12-19T20:42:26+00:00"
     },
     {
      "id": "336387340",
@@ -3585,6 +4170,21 @@
      "first_seen": "2026-12-17T02:37:11+00:00"
     },
     {
+     "id": "336496141",
+     "title": "LENOVO WIRELESS MOUSE (WL150)   2.4G USB-A",
+     "lot_number": "22127",
+     "url": "https://encoreauctions.hibid.com/lot/336496141/lenovo-wireless-mouse-wl150-2-4g-usb-a",
+     "image": "https://cdn.hibid.com/img.axd?id=8484701245&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=8RRM5CcvLbZVJlddg1dVRJj5jELPHSlJ&h=350&w=350",
+     "auction": "Canada's Largest Auction: Sunday Mega Liquidation Event!",
+     "auctioneer": "Encore Auctions Inc",
+     "closes": "2026-12-20T12:00:00",
+     "currency": "CAD",
+     "high": 0,
+     "price": 1.0,
+     "bids": 0,
+     "first_seen": "2026-12-19T20:42:26+00:00"
+    },
+    {
      "id": "336496189",
      "title": "LOGITECH MX MASTER 4 ERGONOMIC MOUSE - GRAPHIT",
      "lot_number": "22175",
@@ -3628,6 +4228,21 @@
      "price": 1.0,
      "bids": 0,
      "first_seen": "2026-12-17T02:37:11+00:00"
+    },
+    {
+     "id": "336496780",
+     "title": "CONCEPT ONE MINNIE MOUSE EMBROIDERED DAD HAT",
+     "lot_number": "22517",
+     "url": "https://encoreauctions.hibid.com/lot/336496780/concept-one-minnie-mouse-embroidered-dad-hat",
+     "image": "https://cdn.hibid.com/img.axd?id=8484685677&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=0YDY7odf7RY9N%2fdyUaoABEKzt6Goviqb&h=350&w=350",
+     "auction": "Canada's Largest Auction: Sunday Mega Liquidation Event!",
+     "auctioneer": "Encore Auctions Inc",
+     "closes": "2026-12-20T12:00:00",
+     "currency": "CAD",
+     "high": 1.0,
+     "price": 2.0,
+     "bids": 1,
+     "first_seen": "2026-12-19T20:42:26+00:00"
     },
     {
      "id": "336496829",
@@ -3765,6 +4380,21 @@
      "first_seen": "2026-12-17T02:37:11+00:00"
     },
     {
+     "id": "336498796",
+     "title": "LOGITECH M196 BLUETOOTH WIRELESS MOUSE - OFF W",
+     "lot_number": "24402",
+     "url": "https://encoreauctions.hibid.com/lot/336498796/logitech-m196-bluetooth-wireless-mouse-off-w",
+     "image": "https://cdn.hibid.com/img.axd?id=8484526804&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=NfFxgSMuIoPtSfnLVxO7MetKg6l6nvVy&h=350&w=350",
+     "auction": "Canada's Largest Auction: Sunday Mega Liquidation Event!",
+     "auctioneer": "Encore Auctions Inc",
+     "closes": "2026-12-20T12:00:00",
+     "currency": "CAD",
+     "high": 0,
+     "price": 1.0,
+     "bids": 0,
+     "first_seen": "2026-12-19T20:42:26+00:00"
+    },
+    {
      "id": "336498865",
      "title": "LOGITECH MK250 WIRELESS KEYBOARD & MOUSE - WHI",
      "lot_number": "24470",
@@ -3778,6 +4408,21 @@
      "price": 1.0,
      "bids": 0,
      "first_seen": "2026-12-17T02:37:11+00:00"
+    },
+    {
+     "id": "336498945",
+     "title": "RAZER BASILISK V3 X WIRELESS GAMING MOUSE, BLA",
+     "lot_number": "24550",
+     "url": "https://encoreauctions.hibid.com/lot/336498945/razer-basilisk-v3-x-wireless-gaming-mouse-bla",
+     "image": "https://cdn.hibid.com/img.axd?id=8484908006&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=sbmV%2bDitGmWyKOZ9%2bmMWYF0l4neUi1OL&h=350&w=350",
+     "auction": "Canada's Largest Auction: Sunday Mega Liquidation Event!",
+     "auctioneer": "Encore Auctions Inc",
+     "closes": "2026-12-20T12:00:00",
+     "currency": "CAD",
+     "high": 1.0,
+     "price": 2.0,
+     "bids": 1,
+     "first_seen": "2026-12-19T20:42:26+00:00"
     },
     {
      "id": "336499022",
@@ -3864,9 +4509,9 @@
      "auctioneer": "Encore Auctions Inc",
      "closes": "2026-12-20T12:00:00",
      "currency": "CAD",
-     "high": 10.0,
-     "price": 11.0,
-     "bids": 11,
+     "high": 12.0,
+     "price": 13.0,
+     "bids": 12,
      "first_seen": "2026-12-17T02:37:11+00:00"
     },
     {
@@ -4048,6 +4693,21 @@
      "price": 1.0,
      "bids": 0,
      "first_seen": "2026-12-19T07:51:21+00:00"
+    },
+    {
+     "id": "336816913",
+     "title": "RAZER VIPER V3 WIRELESS GAMING MOUSE, 82G, BLA",
+     "lot_number": "1979",
+     "url": "https://encoreauctions.hibid.com/lot/336816913/razer-viper-v3-wireless-gaming-mouse-82g-bla",
+     "image": "https://cdn.hibid.com/img.axd?id=8485357434&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=BinvDCoTbgL4NTM5rXoufugF%2bOTaUq51&h=350&w=350",
+     "auction": "Canada's Largest Auction: New Year's Day Blockbuster!",
+     "auctioneer": "Encore Auctions Inc",
+     "closes": "2027-01-01T12:00:00",
+     "currency": "CAD",
+     "high": 0,
+     "price": 1.0,
+     "bids": 0,
+     "first_seen": "2026-12-19T20:42:26+00:00"
     },
     {
      "id": "336816938",
@@ -4275,6 +4935,21 @@
      "first_seen": "2026-12-19T07:51:21+00:00"
     },
     {
+     "id": "336818726",
+     "title": "9M 11W CROCS WOMEN'S DISNEY MICKEY & MINNIE MOUSE",
+     "lot_number": "3792",
+     "url": "https://encoreauctions.hibid.com/lot/336818726/9m-11w-crocs-women-s-disney-mickey-minnie-mouse",
+     "image": "https://cdn.hibid.com/img.axd?id=8485375256&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=l5T3KzqTcLUf5JDENNeCyyr7LQDYonFQ&h=350&w=350",
+     "auction": "Canada's Largest Auction: New Year's Day Blockbuster!",
+     "auctioneer": "Encore Auctions Inc",
+     "closes": "2027-01-01T12:00:00",
+     "currency": "CAD",
+     "high": 0,
+     "price": 1.0,
+     "bids": 0,
+     "first_seen": "2026-12-19T20:42:26+00:00"
+    },
+    {
      "id": "336818866",
      "title": "LOGITECH MK540 WIRELESS KEYBOARD AND MOUSE COM",
      "lot_number": "3932",
@@ -4374,9 +5049,9 @@
      "auctioneer": "Encore Auctions Inc",
      "closes": "2027-01-01T12:00:00",
      "currency": "CAD",
-     "high": 0,
-     "price": 1.0,
-     "bids": 0,
+     "high": 1.0,
+     "price": 2.0,
+     "bids": 1,
      "first_seen": "2026-12-19T07:51:21+00:00"
     },
     {
@@ -4764,9 +5439,9 @@
      "auctioneer": "Encore Auctions Inc",
      "closes": "2027-01-01T12:00:00",
      "currency": "CAD",
-     "high": 0,
-     "price": 1.0,
-     "bids": 0,
+     "high": 1.0,
+     "price": 2.0,
+     "bids": 1,
      "first_seen": "2026-12-19T07:51:21+00:00"
     },
     {
@@ -4779,9 +5454,9 @@
      "auctioneer": "Encore Auctions Inc",
      "closes": "2027-01-01T12:00:00",
      "currency": "CAD",
-     "high": 0,
-     "price": 1.0,
-     "bids": 0,
+     "high": 1.0,
+     "price": 2.0,
+     "bids": 1,
      "first_seen": "2026-12-19T07:51:21+00:00"
     },
     {
@@ -5013,25 +5688,10 @@
      "auctioneer": "Encore Auctions Inc",
      "closes": "2026-12-20T12:00:00",
      "currency": "CAD",
-     "high": 21.0,
-     "price": 22.0,
-     "bids": 14,
+     "high": 22.0,
+     "price": 23.0,
+     "bids": 15,
      "first_seen": "2026-12-12T18:40:31+00:00"
-    },
-    {
-     "id": "335881938",
-     "title": "LOGITECH ALTO KEYS K98M WIRELESS KEYBOARD",
-     "lot_number": "1151",
-     "url": "https://encoreauctions.hibid.com/lot/335881938/logitech-alto-keys-k98m-wireless-keyboard",
-     "image": "https://cdn.hibid.com/img.axd?id=8484081180&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=FarzUSdKj7bjAqKsy4RBBmSCcL1%2fGGi3&h=350&w=350",
-     "auction": "Canada's Largest Auction: Sunday Mega Liquidation Event!",
-     "auctioneer": "Encore Auctions Inc",
-     "closes": "2026-12-20T12:00:00",
-     "currency": "CAD",
-     "high": 4.0,
-     "price": 5.0,
-     "bids": 4,
-     "first_seen": "2026-12-17T23:15:55+00:00"
     },
     {
      "id": "335882298",
@@ -5094,21 +5754,6 @@
      "first_seen": "2026-12-12T18:40:31+00:00"
     },
     {
-     "id": "335884732",
-     "title": "ASUS ROG AZOTH EXTREME   WIRELESS 75% KEYBOARD",
-     "lot_number": "3580",
-     "url": "https://encoreauctions.hibid.com/lot/335884732/asus-rog-azoth-extreme-wireless-75-keyboard",
-     "image": "https://cdn.hibid.com/img.axd?id=8484278398&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=L%2f0RDl53xC2sLhMc31rUu0ktRbWn9UUy&h=350&w=350",
-     "auction": "Canada's Largest Auction: Sunday Mega Liquidation Event!",
-     "auctioneer": "Encore Auctions Inc",
-     "closes": "2026-12-20T12:00:00",
-     "currency": "CAD",
-     "high": 190.0,
-     "price": 200.0,
-     "bids": 25,
-     "first_seen": "2026-12-17T23:15:55+00:00"
-    },
-    {
      "id": "335885237",
      "title": "LOGITECH ERGO K860 WIRELESS KEYBOARD",
      "lot_number": "3883",
@@ -5169,21 +5814,6 @@
      "first_seen": "2026-12-12T18:40:31+00:00"
     },
     {
-     "id": "335885912",
-     "title": "APPLE MAGIC KEYBOARD WITH TOUCH ID & NUMPAD",
-     "lot_number": "4558",
-     "url": "https://encoreauctions.hibid.com/lot/335885912/apple-magic-keyboard-with-touch-id-numpad",
-     "image": "https://cdn.hibid.com/img.axd?id=8484331188&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=TWCRxGO5nx6Jh6J8Fo9C3q8knHlXXCz9&h=350&w=350",
-     "auction": "Canada's Largest Auction: Sunday Mega Liquidation Event!",
-     "auctioneer": "Encore Auctions Inc",
-     "closes": "2026-12-20T12:00:00",
-     "currency": "CAD",
-     "high": 25.0,
-     "price": 26.0,
-     "bids": 4,
-     "first_seen": "2026-12-17T23:15:55+00:00"
-    },
-    {
      "id": "335886184",
      "title": "STEELSERIES APEX 5 HYBRID MECHANICAL KEYBOARD",
      "lot_number": "4830",
@@ -5196,21 +5826,6 @@
      "high": 32.5,
      "price": 35.0,
      "bids": 13,
-     "first_seen": "2026-12-12T18:40:31+00:00"
-    },
-    {
-     "id": "335886228",
-     "title": "LOGITECH MK850 WIRELESS KEYBOARD & MOUSE COMBO",
-     "lot_number": "4874",
-     "url": "https://encoreauctions.hibid.com/lot/335886228/logitech-mk850-wireless-keyboard-mouse-combo",
-     "image": "https://cdn.hibid.com/img.axd?id=8485051999&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=jsCIJxe9y0xg1pGcmmuyipXBwUxHjCPA&h=350&w=350",
-     "auction": "Canada's Largest Auction: Sunday Mega Liquidation Event!",
-     "auctioneer": "Encore Auctions Inc",
-     "closes": "2026-12-20T12:00:00",
-     "currency": "CAD",
-     "high": 2.0,
-     "price": 3.0,
-     "bids": 2,
      "first_seen": "2026-12-12T18:40:31+00:00"
     },
     {
@@ -5242,6 +5857,21 @@
      "price": 17.0,
      "bids": 5,
      "first_seen": "2026-12-12T18:40:31+00:00"
+    },
+    {
+     "id": "336045115",
+     "title": "AMAZON BASICS WIRELESS KEYBOARD & MOUSE COMBO",
+     "lot_number": "5245",
+     "url": "https://encoreauctions.hibid.com/lot/336045115/amazon-basics-wireless-keyboard-mouse-combo",
+     "image": "https://cdn.hibid.com/img.axd?id=8484628875&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=L3UnXZ%2bx3Az4d6Mu%2fSdW%2bGrZD6o9ICaF&h=350&w=350",
+     "auction": "Canada's Largest Auction: Sunday Mega Liquidation Event!",
+     "auctioneer": "Encore Auctions Inc",
+     "closes": "2026-12-20T12:00:00",
+     "currency": "CAD",
+     "high": 4.0,
+     "price": 5.0,
+     "bids": 3,
+     "first_seen": "2026-12-13T23:10:41+00:00"
     },
     {
      "id": "336046180",
@@ -5304,6 +5934,21 @@
      "first_seen": "2026-12-13T23:10:41+00:00"
     },
     {
+     "id": "336048326",
+     "title": "LOGITECH MK120 KEYBOARD & MOUSE COMBO - BLACK",
+     "lot_number": "7620",
+     "url": "https://encoreauctions.hibid.com/lot/336048326/logitech-mk120-keyboard-mouse-combo-black",
+     "image": "https://cdn.hibid.com/img.axd?id=8484528997&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=zepnzCdVJ%2bZ%2bmiOWxjaqYiTx%2fEOc94La&h=350&w=350",
+     "auction": "Canada's Largest Auction: Sunday Mega Liquidation Event!",
+     "auctioneer": "Encore Auctions Inc",
+     "closes": "2026-12-20T12:00:00",
+     "currency": "CAD",
+     "high": 0,
+     "price": 1.0,
+     "bids": 0,
+     "first_seen": "2026-12-13T23:10:41+00:00"
+    },
+    {
      "id": "336048834",
      "title": "ROLAND PIANO OR KEYBOARD CASE (CB-BAX)",
      "lot_number": "8128",
@@ -5328,24 +5973,9 @@
      "auctioneer": "Encore Auctions Inc",
      "closes": "2026-12-20T12:00:00",
      "currency": "CAD",
-     "high": 11.0,
-     "price": 12.0,
-     "bids": 9,
-     "first_seen": "2026-12-13T23:10:41+00:00"
-    },
-    {
-     "id": "336049206",
-     "title": "LOGITECH MK540 WIRELESS KEYBOARD & MOUSE",
-     "lot_number": "8500",
-     "url": "https://encoreauctions.hibid.com/lot/336049206/logitech-mk540-wireless-keyboard-mouse",
-     "image": "https://cdn.hibid.com/img.axd?id=8484876116&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=97rlSRNnlm%2fyiESYPvITcdCUWcSfkz7i&h=350&w=350",
-     "auction": "Canada's Largest Auction: Sunday Mega Liquidation Event!",
-     "auctioneer": "Encore Auctions Inc",
-     "closes": "2026-12-20T12:00:00",
-     "currency": "CAD",
-     "high": 1.0,
-     "price": 2.0,
-     "bids": 1,
+     "high": 14.0,
+     "price": 15.0,
+     "bids": 12,
      "first_seen": "2026-12-13T23:10:41+00:00"
     },
     {
@@ -5379,41 +6009,11 @@
      "first_seen": "2026-12-13T23:10:41+00:00"
     },
     {
-     "id": "336049690",
-     "title": "LOGITECH PEBBLE 2 WIRELESS KEYBOARD & MOUSE",
-     "lot_number": "8984",
-     "url": "https://encoreauctions.hibid.com/lot/336049690/logitech-pebble-2-wireless-keyboard-mouse",
-     "image": "https://cdn.hibid.com/img.axd?id=8484915020&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=WnX7Vh9SlmUcNI8BBJG0wjR0xLWMtICZ&h=350&w=350",
-     "auction": "Canada's Largest Auction: Sunday Mega Liquidation Event!",
-     "auctioneer": "Encore Auctions Inc",
-     "closes": "2026-12-20T12:00:00",
-     "currency": "CAD",
-     "high": 2.0,
-     "price": 3.0,
-     "bids": 2,
-     "first_seen": "2026-12-13T23:10:41+00:00"
-    },
-    {
-     "id": "336233897",
-     "title": "LOGITECH ALTO KEYS K98M WIRELESS KEYBOARD",
-     "lot_number": "9150",
-     "url": "https://encoreauctions.hibid.com/lot/336233897/logitech-alto-keys-k98m-wireless-keyboard",
-     "image": "https://cdn.hibid.com/img.axd?id=8485119126&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=8iVyRbA11Mzp1rD75pvUf3bBusMllptK&h=350&w=350",
-     "auction": "Canada's Largest Auction: Sunday Mega Liquidation Event!",
-     "auctioneer": "Encore Auctions Inc",
-     "closes": "2026-12-20T12:00:00",
-     "currency": "CAD",
-     "high": 3.0,
-     "price": 4.0,
-     "bids": 3,
-     "first_seen": "2026-12-17T23:15:55+00:00"
-    },
-    {
-     "id": "336234200",
-     "title": "LOGITECH MK540 WIRELESS KEYBOARD & MOUSE",
-     "lot_number": "9482",
-     "url": "https://encoreauctions.hibid.com/lot/336234200/logitech-mk540-wireless-keyboard-mouse",
-     "image": "https://cdn.hibid.com/img.axd?id=8484876229&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=sfQV%2f%2bkCcYaxKMc9a2Gn7TxCO4TixhLj&h=350&w=350",
+     "id": "336049705",
+     "title": "LOGITECH MK270 WIRELESS KEYBOARD & MOUSE COMBO",
+     "lot_number": "8999",
+     "url": "https://encoreauctions.hibid.com/lot/336049705/logitech-mk270-wireless-keyboard-mouse-combo",
+     "image": "https://cdn.hibid.com/img.axd?id=8484683587&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=4U01yrGaD8aEaaJfabZ3tkMExJykeYfP&h=350&w=350",
      "auction": "Canada's Largest Auction: Sunday Mega Liquidation Event!",
      "auctioneer": "Encore Auctions Inc",
      "closes": "2026-12-20T12:00:00",
@@ -5421,7 +6021,7 @@
      "high": 1.0,
      "price": 2.0,
      "bids": 1,
-     "first_seen": "2026-12-15T07:57:52+00:00"
+     "first_seen": "2026-12-13T23:10:41+00:00"
     },
     {
      "id": "336234205",
@@ -5466,21 +6066,6 @@
      "high": 1.0,
      "price": 2.0,
      "bids": 1,
-     "first_seen": "2026-12-15T07:57:52+00:00"
-    },
-    {
-     "id": "336235049",
-     "title": "MSI FORGE GK320 RED GAMING KEYBOARD & MOUSE",
-     "lot_number": "10373",
-     "url": "https://encoreauctions.hibid.com/lot/336235049/msi-forge-gk320-red-gaming-keyboard-mouse",
-     "image": "https://cdn.hibid.com/img.axd?id=8484913851&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=kqYQYCtSX5AvdaPce3V%2f7HOia%2bzXVin6&h=350&w=350",
-     "auction": "Canada's Largest Auction: Sunday Mega Liquidation Event!",
-     "auctioneer": "Encore Auctions Inc",
-     "closes": "2026-12-20T12:00:00",
-     "currency": "CAD",
-     "high": 4.0,
-     "price": 5.0,
-     "bids": 4,
      "first_seen": "2026-12-15T07:57:52+00:00"
     },
     {
@@ -5559,21 +6144,6 @@
      "first_seen": "2026-12-15T07:57:52+00:00"
     },
     {
-     "id": "336237339",
-     "title": "ELECTRIDUCT 1U SLIDING KEYBOARD TRAY, 10.8\" DE",
-     "lot_number": "12600",
-     "url": "https://encoreauctions.hibid.com/lot/336237339/electriduct-1u-sliding-keyboard-tray-10-8-de",
-     "image": "https://cdn.hibid.com/img.axd?id=8484994312&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=lHwRXsX81%2bdma%2bL2ukn5Xd%2fldObJlEwp&h=350&w=350",
-     "auction": "Canada's Largest Auction: Sunday Mega Liquidation Event!",
-     "auctioneer": "Encore Auctions Inc",
-     "closes": "2026-12-20T12:00:00",
-     "currency": "CAD",
-     "high": 1.0,
-     "price": 2.0,
-     "bids": 1,
-     "first_seen": "2026-12-17T23:15:55+00:00"
-    },
-    {
      "id": "336239390",
      "title": "GLAMOROUS SKIN FOR IPAD MAGIC KEYBOARD FOLIO",
      "lot_number": "14610",
@@ -5589,21 +6159,6 @@
      "first_seen": "2026-12-19T13:42:34+00:00"
     },
     {
-     "id": "336239394",
-     "title": "LOGITECH MK880 KEYBOARD AND MOUSE, FRENCH CANA",
-     "lot_number": "14614",
-     "url": "https://encoreauctions.hibid.com/lot/336239394/logitech-mk880-keyboard-and-mouse-french-cana",
-     "image": "https://cdn.hibid.com/img.axd?id=8485104120&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=gBhvKop47Sbv5LhbQ%2bMuicKMkkuu6r8x&h=350&w=350",
-     "auction": "Canada's Largest Auction: Sunday Mega Liquidation Event!",
-     "auctioneer": "Encore Auctions Inc",
-     "closes": "2026-12-20T12:00:00",
-     "currency": "CAD",
-     "high": 1.0,
-     "price": 2.0,
-     "bids": 1,
-     "first_seen": "2026-12-15T07:57:52+00:00"
-    },
-    {
      "id": "336384455",
      "title": "PORTABLE 61-KEY ROLL-UP PIANO KEYBOARD",
      "lot_number": "14955",
@@ -5613,25 +6168,10 @@
      "auctioneer": "Encore Auctions Inc",
      "closes": "2026-12-20T12:00:00",
      "currency": "CAD",
-     "high": 1.0,
-     "price": 2.0,
-     "bids": 1,
+     "high": 2.0,
+     "price": 3.0,
+     "bids": 2,
      "first_seen": "2026-12-16T14:43:01+00:00"
-    },
-    {
-     "id": "336384584",
-     "title": "LOGITECH MK345 FULL-SIZE WIRELESS KEYBOARD & M",
-     "lot_number": "15126",
-     "url": "https://encoreauctions.hibid.com/lot/336384584/logitech-mk345-full-size-wireless-keyboard-m",
-     "image": "https://cdn.hibid.com/img.axd?id=8484810580&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=FByTDwzZDLDhaOVIv9H2h69jdTpXobE7&h=350&w=350",
-     "auction": "Canada's Largest Auction: Sunday Mega Liquidation Event!",
-     "auctioneer": "Encore Auctions Inc",
-     "closes": "2026-12-20T12:00:00",
-     "currency": "CAD",
-     "high": 1.0,
-     "price": 2.0,
-     "bids": 1,
-     "first_seen": "2026-12-17T23:15:55+00:00"
     },
     {
      "id": "336385087",
@@ -5694,6 +6234,21 @@
      "first_seen": "2026-12-16T14:43:01+00:00"
     },
     {
+     "id": "336387931",
+     "title": "AMAZON BASICS USB KEYBOARD AND WIRED MOUSE BUN",
+     "lot_number": "18600",
+     "url": "https://encoreauctions.hibid.com/lot/336387931/amazon-basics-usb-keyboard-and-wired-mouse-bun",
+     "image": "https://cdn.hibid.com/img.axd?id=8484546547&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=rXK4ybKJAEiYbZ24iWRswc2LF9VA2SoE&h=350&w=350",
+     "auction": "Canada's Largest Auction: Sunday Mega Liquidation Event!",
+     "auctioneer": "Encore Auctions Inc",
+     "closes": "2026-12-20T12:00:00",
+     "currency": "CAD",
+     "high": 1.0,
+     "price": 2.0,
+     "bids": 1,
+     "first_seen": "2026-12-16T14:43:01+00:00"
+    },
+    {
      "id": "336387953",
      "title": "COILED USB-C KEYBOARD CABLE WITH AVIATOR PLUG",
      "lot_number": "18622",
@@ -5707,6 +6262,21 @@
      "price": 1.0,
      "bids": 0,
      "first_seen": "2026-12-19T13:42:34+00:00"
+    },
+    {
+     "id": "336388831",
+     "title": "LOGITECH K250 WIRELESS KEYBOARD WITH NUMBER PA",
+     "lot_number": "19435",
+     "url": "https://encoreauctions.hibid.com/lot/336388831/logitech-k250-wireless-keyboard-with-number-pa",
+     "image": "https://cdn.hibid.com/img.axd?id=8484653150&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=XYyrHVku8Lrri%2bV8Lq0iJILt8mJeYXSb&h=350&w=350",
+     "auction": "Canada's Largest Auction: Sunday Mega Liquidation Event!",
+     "auctioneer": "Encore Auctions Inc",
+     "closes": "2026-12-20T12:00:00",
+     "currency": "CAD",
+     "high": 0,
+     "price": 1.0,
+     "bids": 0,
+     "first_seen": "2026-12-19T20:42:26+00:00"
     },
     {
      "id": "336389236",
@@ -5724,41 +6294,11 @@
      "first_seen": "2026-12-16T14:43:01+00:00"
     },
     {
-     "id": "336492415",
-     "title": "VIVO CLAMP-ON KEYBOARD/MOUSE TRAY, 27X11\"",
-     "lot_number": "20221",
-     "url": "https://encoreauctions.hibid.com/lot/336492415/vivo-clamp-on-keyboard-mouse-tray-27x11",
-     "image": "https://cdn.hibid.com/img.axd?id=8484886701&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=uRSRbEo1SsbLc%2fl5ffrhahq5l2a95Dqj&h=350&w=350",
-     "auction": "Canada's Largest Auction: Sunday Mega Liquidation Event!",
-     "auctioneer": "Encore Auctions Inc",
-     "closes": "2026-12-20T12:00:00",
-     "currency": "CAD",
-     "high": 0,
-     "price": 1.0,
-     "bids": 0,
-     "first_seen": "2026-12-17T02:37:11+00:00"
-    },
-    {
      "id": "336494178",
      "title": "LOGITECH MK270 WIRELESS KEYBOARD & MOUSE",
      "lot_number": "20948",
      "url": "https://encoreauctions.hibid.com/lot/336494178/logitech-mk270-wireless-keyboard-mouse",
      "image": "https://cdn.hibid.com/img.axd?id=8484688942&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=EWfJgtcUBtd6zdgMJ%2fdXcj1M8kNfPPUz&h=350&w=350",
-     "auction": "Canada's Largest Auction: Sunday Mega Liquidation Event!",
-     "auctioneer": "Encore Auctions Inc",
-     "closes": "2026-12-20T12:00:00",
-     "currency": "CAD",
-     "high": 0,
-     "price": 1.0,
-     "bids": 0,
-     "first_seen": "2026-12-17T02:37:11+00:00"
-    },
-    {
-     "id": "336496156",
-     "title": "LOGITECH G213 PRODIGY WIRED GAMING KEYBOARD",
-     "lot_number": "22142",
-     "url": "https://encoreauctions.hibid.com/lot/336496156/logitech-g213-prodigy-wired-gaming-keyboard",
-     "image": "https://cdn.hibid.com/img.axd?id=8484831466&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=HwQmYGPCJVJ0VT%2fBERXxQBlUUVsh%2b8TL&h=350&w=350",
      "auction": "Canada's Largest Auction: Sunday Mega Liquidation Event!",
      "auctioneer": "Encore Auctions Inc",
      "closes": "2026-12-20T12:00:00",
@@ -6009,41 +6549,11 @@
      "first_seen": "2026-12-19T07:51:21+00:00"
     },
     {
-     "id": "336817805",
-     "title": "LOGITECH G915 X WIRED KEYBOARD, LINEAR, BLACK",
-     "lot_number": "2871",
-     "url": "https://encoreauctions.hibid.com/lot/336817805/logitech-g915-x-wired-keyboard-linear-black",
-     "image": "https://cdn.hibid.com/img.axd?id=8485365748&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=%2blvNj53hqDuz3ytGZfa%2brbXOW1LpO3yh&h=350&w=350",
-     "auction": "Canada's Largest Auction: New Year's Day Blockbuster!",
-     "auctioneer": "Encore Auctions Inc",
-     "closes": "2027-01-01T12:00:00",
-     "currency": "CAD",
-     "high": 0,
-     "price": 1.0,
-     "bids": 0,
-     "first_seen": "2026-12-19T07:51:21+00:00"
-    },
-    {
      "id": "336818019",
      "title": "ROCKJAM XFINITY HEAVY-DUTY KEYBOARD STAND",
      "lot_number": "3085",
      "url": "https://encoreauctions.hibid.com/lot/336818019/rockjam-xfinity-heavy-duty-keyboard-stand",
      "image": "https://cdn.hibid.com/img.axd?id=8485367487&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=JFnKufDRcwIfSUTMCCjL69Fa%2bknIOBf4&h=350&w=350",
-     "auction": "Canada's Largest Auction: New Year's Day Blockbuster!",
-     "auctioneer": "Encore Auctions Inc",
-     "closes": "2027-01-01T12:00:00",
-     "currency": "CAD",
-     "high": 0,
-     "price": 1.0,
-     "bids": 0,
-     "first_seen": "2026-12-19T07:51:21+00:00"
-    },
-    {
-     "id": "336818866",
-     "title": "LOGITECH MK540 WIRELESS KEYBOARD AND MOUSE COM",
-     "lot_number": "3932",
-     "url": "https://encoreauctions.hibid.com/lot/336818866/logitech-mk540-wireless-keyboard-and-mouse-com",
-     "image": "https://cdn.hibid.com/img.axd?id=8485380146&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=sO4QnZ19z9sH43pJlCeOleUdPjRYGs9Z&h=350&w=350",
      "auction": "Canada's Largest Auction: New Year's Day Blockbuster!",
      "auctioneer": "Encore Auctions Inc",
      "closes": "2027-01-01T12:00:00",
@@ -6078,9 +6588,9 @@
      "auctioneer": "Encore Auctions Inc",
      "closes": "2027-01-01T12:00:00",
      "currency": "CAD",
-     "high": 0,
-     "price": 1.0,
-     "bids": 0,
+     "high": 1.0,
+     "price": 2.0,
+     "bids": 1,
      "first_seen": "2026-12-19T07:51:21+00:00"
     },
     {
@@ -6159,41 +6669,11 @@
      "first_seen": "2026-12-19T07:51:21+00:00"
     },
     {
-     "id": "336823358",
-     "title": "LOGITECH G915 X WIRED GAMING KEYBOARD (TACTILE",
-     "lot_number": "7896",
-     "url": "https://encoreauctions.hibid.com/lot/336823358/logitech-g915-x-wired-gaming-keyboard-tactile",
-     "image": "https://cdn.hibid.com/img.axd?id=8485438330&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=cz%2bDdYXJywbBIrffxPo7B9lVLfky05l5&h=350&w=350",
-     "auction": "Canada's Largest Auction: New Year's Day Blockbuster!",
-     "auctioneer": "Encore Auctions Inc",
-     "closes": "2027-01-01T12:00:00",
-     "currency": "CAD",
-     "high": 0,
-     "price": 1.0,
-     "bids": 0,
-     "first_seen": "2026-12-19T07:51:21+00:00"
-    },
-    {
      "id": "336823752",
      "title": "LOGITECH WAVE KEYS MK670 WIRELESS KEYBOARD & M",
      "lot_number": "8290",
      "url": "https://encoreauctions.hibid.com/lot/336823752/logitech-wave-keys-mk670-wireless-keyboard-m",
      "image": "https://cdn.hibid.com/img.axd?id=8485445517&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=3RAEORe1czEdA9%2bbg3Q0bMVP8Ay9SYFZ&h=350&w=350",
-     "auction": "Canada's Largest Auction: New Year's Day Blockbuster!",
-     "auctioneer": "Encore Auctions Inc",
-     "closes": "2027-01-01T12:00:00",
-     "currency": "CAD",
-     "high": 0,
-     "price": 1.0,
-     "bids": 0,
-     "first_seen": "2026-12-19T07:51:21+00:00"
-    },
-    {
-     "id": "336824009",
-     "title": "VICTSING WIRED GAMING KEYBOARD, RAINBOW BACKLI",
-     "lot_number": "8548",
-     "url": "https://encoreauctions.hibid.com/lot/336824009/victsing-wired-gaming-keyboard-rainbow-backli",
-     "image": "https://cdn.hibid.com/img.axd?id=8485450451&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=5Jk5EFmwgAXuMf2X7NrEy2mj7%2bSh%2bYBp&h=350&w=350",
      "auction": "Canada's Largest Auction: New Year's Day Blockbuster!",
      "auctioneer": "Encore Auctions Inc",
      "closes": "2027-01-01T12:00:00",
@@ -6208,5 +6688,5 @@
    "error": ""
   }
  ],
- "updated": "2026-12-19T17:55:02+00:00"
+ "updated": "2026-12-19T20:42:26+00:00"
 }
