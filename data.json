@@ -30,9 +30,9 @@
      "auctioneer": "Encore Auctions Inc",
      "closes": "2027-01-01T12:00:00",
      "currency": "CAD",
-     "high": 3.0,
-     "price": 4.0,
-     "bids": 3,
+     "high": 4.0,
+     "price": 5.0,
+     "bids": 4,
      "first_seen": "2026-12-19T17:55:02+00:00"
     },
     {
@@ -60,40 +60,10 @@
      "auctioneer": "Encore Auctions Inc",
      "closes": "2027-01-01T12:00:00",
      "currency": "CAD",
-     "high": 1.0,
-     "price": 2.0,
-     "bids": 1,
+     "high": 3.0,
+     "price": 4.0,
+     "bids": 2,
      "first_seen": "2026-12-19T07:51:21+00:00"
-    },
-    {
-     "id": "336816133",
-     "title": "PAMO UNDER-DESK CABLE SET, 3-PACK, GREY/SILVER",
-     "lot_number": "1198",
-     "url": "https://encoreauctions.hibid.com/lot/336816133/pamo-under-desk-cable-set-3-pack-grey-silver",
-     "image": "https://cdn.hibid.com/img.axd?id=8485350791&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=wkfnCZQbT8OAZuBftZZ3zmFRIMR%2f3aWw&h=350&w=350",
-     "auction": "Canada's Largest Auction: New Year's Day Blockbuster!",
-     "auctioneer": "Encore Auctions Inc",
-     "closes": "2027-01-01T12:00:00",
-     "currency": "CAD",
-     "high": 0,
-     "price": 1.0,
-     "bids": 0,
-     "first_seen": "2026-12-20T02:21:59+00:00"
-    },
-    {
-     "id": "336817176",
-     "title": "HEATED FOOT REST UNDER DESK, ERGO FOOT STOOL",
-     "lot_number": "2242",
-     "url": "https://encoreauctions.hibid.com/lot/336817176/heated-foot-rest-under-desk-ergo-foot-stool",
-     "image": "https://cdn.hibid.com/img.axd?id=8485359921&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=sdqtVSGPc5vGaRDYHULXV78yCi6eqSlG&h=350&w=350",
-     "auction": "Canada's Largest Auction: New Year's Day Blockbuster!",
-     "auctioneer": "Encore Auctions Inc",
-     "closes": "2027-01-01T12:00:00",
-     "currency": "CAD",
-     "high": 1.0,
-     "price": 2.0,
-     "bids": 1,
-     "first_seen": "2026-12-20T02:21:59+00:00"
     },
     {
      "id": "336818268",
@@ -105,9 +75,9 @@
      "auctioneer": "Encore Auctions Inc",
      "closes": "2027-01-01T12:00:00",
      "currency": "CAD",
-     "high": 1.0,
-     "price": 2.0,
-     "bids": 1,
+     "high": 8.0,
+     "price": 9.0,
+     "bids": 3,
      "first_seen": "2026-12-19T07:51:21+00:00"
     },
     {
@@ -291,36 +261,6 @@
      "first_seen": "2026-12-19T07:51:21+00:00"
     },
     {
-     "id": "336822171",
-     "title": "MONARCH SPECIALTIES INC. COMPUTER DESK",
-     "lot_number": "6708",
-     "url": "https://encoreauctions.hibid.com/lot/336822171/monarch-specialties-inc-computer-desk",
-     "image": "https://cdn.hibid.com/img.axd?id=8485418875&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=5hGylVHf%2faUIEG0DsJcWEGTjgyltlJ%2br&h=350&w=350",
-     "auction": "Canada's Largest Auction: New Year's Day Blockbuster!",
-     "auctioneer": "Encore Auctions Inc",
-     "closes": "2027-01-01T12:00:00",
-     "currency": "CAD",
-     "high": 0,
-     "price": 1.0,
-     "bids": 0,
-     "first_seen": "2026-12-20T02:21:59+00:00"
-    },
-    {
-     "id": "336822174",
-     "title": "MONARCH SPECIALTIES INC. COMPUTER DESK",
-     "lot_number": "6711",
-     "url": "https://encoreauctions.hibid.com/lot/336822174/monarch-specialties-inc-computer-desk",
-     "image": "https://cdn.hibid.com/img.axd?id=8485418940&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=DoJ6jRDQChe7oI1%2bWzdrxOQInMNreUZV&h=350&w=350",
-     "auction": "Canada's Largest Auction: New Year's Day Blockbuster!",
-     "auctioneer": "Encore Auctions Inc",
-     "closes": "2027-01-01T12:00:00",
-     "currency": "CAD",
-     "high": 0,
-     "price": 1.0,
-     "bids": 0,
-     "first_seen": "2026-12-20T02:21:59+00:00"
-    },
-    {
      "id": "336822179",
      "title": "MONARCH SPECIALTIES INC. COMPUTER DESK",
      "lot_number": "6716",
@@ -345,25 +285,10 @@
      "auctioneer": "Encore Auctions Inc",
      "closes": "2027-01-01T12:00:00",
      "currency": "CAD",
-     "high": 0,
-     "price": 1.0,
-     "bids": 0,
+     "high": 1.0,
+     "price": 2.0,
+     "bids": 1,
      "first_seen": "2026-12-19T17:55:02+00:00"
-    },
-    {
-     "id": "336822187",
-     "title": "MONARCH SPECIALTIES INC. COMPUTER DESK",
-     "lot_number": "6724",
-     "url": "https://encoreauctions.hibid.com/lot/336822187/monarch-specialties-inc-computer-desk",
-     "image": "https://cdn.hibid.com/img.axd?id=8485419156&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=bt6CChBaTCyAFC%2bOWKfSQ3r%2fsy1nTzda&h=350&w=350",
-     "auction": "Canada's Largest Auction: New Year's Day Blockbuster!",
-     "auctioneer": "Encore Auctions Inc",
-     "closes": "2027-01-01T12:00:00",
-     "currency": "CAD",
-     "high": 0,
-     "price": 1.0,
-     "bids": 0,
-     "first_seen": "2026-12-20T02:21:59+00:00"
     },
     {
      "id": "336822202",
@@ -450,9 +375,9 @@
      "auctioneer": "Encore Auctions Inc",
      "closes": "2027-01-01T12:00:00",
      "currency": "CAD",
-     "high": 0,
-     "price": 1.0,
-     "bids": 0,
+     "high": 1.0,
+     "price": 2.0,
+     "bids": 1,
      "first_seen": "2026-12-19T17:55:02+00:00"
     },
     {
@@ -516,21 +441,6 @@
      "first_seen": "2026-12-20T14:50:02+00:00"
     },
     {
-     "id": "336910849",
-     "title": "DESK MONITOR ARM",
-     "lot_number": "9860",
-     "url": "https://encoreauctions.hibid.com/lot/336910849/desk-monitor-arm",
-     "image": "https://cdn.hibid.com/img.axd?id=8485753312&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=6ZyWPSNlGWrzxs%2btfUK3n%2foL%2fUbH8qwq&h=350&w=350",
-     "auction": "Canada's Largest Auction: New Year's Day Blockbuster!",
-     "auctioneer": "Encore Auctions Inc",
-     "closes": "2027-01-01T12:00:00",
-     "currency": "CAD",
-     "high": 0,
-     "price": 1.0,
-     "bids": 0,
-     "first_seen": "2026-12-20T14:50:02+00:00"
-    },
-    {
      "id": "336911209",
      "title": "DREO 12\" DESK FAN, QUIET, 3 SPEEDS, 120  TILT",
      "lot_number": "10234",
@@ -551,21 +461,6 @@
      "lot_number": "10413",
      "url": "https://encoreauctions.hibid.com/lot/336911382/ysagi-leather-desk-mat-31-5-x15-7-white",
      "image": "https://cdn.hibid.com/img.axd?id=8485763844&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=wyyxr%2bHvG7l9jMyVLf9q7bayRVXTuQZF&h=350&w=350",
-     "auction": "Canada's Largest Auction: New Year's Day Blockbuster!",
-     "auctioneer": "Encore Auctions Inc",
-     "closes": "2027-01-01T12:00:00",
-     "currency": "CAD",
-     "high": 0,
-     "price": 1.0,
-     "bids": 0,
-     "first_seen": "2026-12-20T14:50:02+00:00"
-    },
-    {
-     "id": "336912179",
-     "title": "VIVO ADJUSTABLE UNDER DESK KEYBOARD TRAY, 27 X",
-     "lot_number": "11211",
-     "url": "https://encoreauctions.hibid.com/lot/336912179/vivo-adjustable-under-desk-keyboard-tray-27-x",
-     "image": "https://cdn.hibid.com/img.axd?id=8485774915&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=Fs6CB%2bObFAy7Cs3TwPLOg%2fOnZo1%2bReoc&h=350&w=350",
      "auction": "Canada's Largest Auction: New Year's Day Blockbuster!",
      "auctioneer": "Encore Auctions Inc",
      "closes": "2027-01-01T12:00:00",
@@ -655,21 +550,6 @@
      "title": "AMAZON BASICS AIR CIRCULATOR FAN, DESK, 3 SPEE",
      "lot_number": "13080",
      "url": "https://encoreauctions.hibid.com/lot/336914048/amazon-basics-air-circulator-fan-desk-3-spee",
-     "image": "",
-     "auction": "Canada's Largest Auction: New Year's Day Blockbuster!",
-     "auctioneer": "Encore Auctions Inc",
-     "closes": "2027-01-01T12:00:00",
-     "currency": "CAD",
-     "high": 0,
-     "price": 1.0,
-     "bids": 0,
-     "first_seen": "2026-12-20T14:50:02+00:00"
-    },
-    {
-     "id": "336914719",
-     "title": "VIVO MONITOR DESK MOUNT, 38\" ULTRAWIDE, 22 LB",
-     "lot_number": "13751",
-     "url": "https://encoreauctions.hibid.com/lot/336914719/vivo-monitor-desk-mount-38-ultrawide-22-lb",
      "image": "",
      "auction": "Canada's Largest Auction: New Year's Day Blockbuster!",
      "auctioneer": "Encore Auctions Inc",
@@ -804,9 +684,9 @@
      "auctioneer": "Encore Auctions Inc",
      "closes": "2027-01-01T12:00:00",
      "currency": "CAD",
-     "high": 3.0,
-     "price": 4.0,
-     "bids": 3,
+     "high": 5.0,
+     "price": 6.0,
+     "bids": 5,
      "first_seen": "2026-12-19T07:51:21+00:00"
     },
     {
@@ -999,9 +879,9 @@
      "auctioneer": "Encore Auctions Inc",
      "closes": "2027-01-01T12:00:00",
      "currency": "CAD",
-     "high": 0,
-     "price": 1.0,
-     "bids": 0,
+     "high": 2.0,
+     "price": 3.0,
+     "bids": 2,
      "first_seen": "2026-12-19T07:51:21+00:00"
     },
     {
@@ -1029,9 +909,9 @@
      "auctioneer": "Encore Auctions Inc",
      "closes": "2027-01-01T12:00:00",
      "currency": "CAD",
-     "high": 0,
-     "price": 1.0,
-     "bids": 0,
+     "high": 1.0,
+     "price": 2.0,
+     "bids": 1,
      "first_seen": "2026-12-20T22:08:12+00:00"
     },
     {
@@ -1044,9 +924,9 @@
      "auctioneer": "Encore Auctions Inc",
      "closes": "2027-01-01T12:00:00",
      "currency": "CAD",
-     "high": 3.0,
-     "price": 4.0,
-     "bids": 2,
+     "high": 6.0,
+     "price": 7.0,
+     "bids": 3,
      "first_seen": "2026-12-19T07:51:21+00:00"
     },
     {
@@ -1224,9 +1104,9 @@
      "auctioneer": "Encore Auctions Inc",
      "closes": "2027-01-01T12:00:00",
      "currency": "CAD",
-     "high": 2.0,
-     "price": 3.0,
-     "bids": 2,
+     "high": 3.0,
+     "price": 4.0,
+     "bids": 3,
      "first_seen": "2026-12-19T07:51:21+00:00"
     },
     {
@@ -1299,9 +1179,9 @@
      "auctioneer": "Encore Auctions Inc",
      "closes": "2027-01-01T12:00:00",
      "currency": "CAD",
-     "high": 0,
-     "price": 1.0,
-     "bids": 0,
+     "high": 1.0,
+     "price": 2.0,
+     "bids": 1,
      "first_seen": "2026-12-19T07:51:21+00:00"
     },
     {
@@ -1344,9 +1224,9 @@
      "auctioneer": "Encore Auctions Inc",
      "closes": "2027-01-01T12:00:00",
      "currency": "CAD",
-     "high": 3.0,
-     "price": 4.0,
-     "bids": 2,
+     "high": 6.0,
+     "price": 7.0,
+     "bids": 3,
      "first_seen": "2026-12-19T07:51:21+00:00"
     },
     {
@@ -1464,9 +1344,9 @@
      "auctioneer": "Encore Auctions Inc",
      "closes": "2027-01-01T12:00:00",
      "currency": "CAD",
-     "high": 1.0,
-     "price": 2.0,
-     "bids": 1,
+     "high": 2.0,
+     "price": 3.0,
+     "bids": 2,
      "first_seen": "2026-12-19T07:51:21+00:00"
     },
     {
@@ -1479,9 +1359,9 @@
      "auctioneer": "Encore Auctions Inc",
      "closes": "2027-01-01T12:00:00",
      "currency": "CAD",
-     "high": 0,
-     "price": 1.0,
-     "bids": 0,
+     "high": 1.0,
+     "price": 2.0,
+     "bids": 1,
      "first_seen": "2026-12-19T07:51:21+00:00"
     },
     {
@@ -1674,9 +1554,9 @@
      "auctioneer": "Encore Auctions Inc",
      "closes": "2027-01-01T12:00:00",
      "currency": "CAD",
-     "high": 5.0,
-     "price": 6.0,
-     "bids": 2,
+     "high": 19.0,
+     "price": 20.0,
+     "bids": 3,
      "first_seen": "2026-12-21T01:13:11+00:00"
     },
     {
@@ -1704,9 +1584,9 @@
      "auctioneer": "Encore Auctions Inc",
      "closes": "2027-01-01T12:00:00",
      "currency": "CAD",
-     "high": 5.0,
-     "price": 6.0,
-     "bids": 3,
+     "high": 19.0,
+     "price": 20.0,
+     "bids": 4,
      "first_seen": "2026-12-21T01:13:11+00:00"
     },
     {
@@ -1719,9 +1599,9 @@
      "auctioneer": "Encore Auctions Inc",
      "closes": "2027-01-01T12:00:00",
      "currency": "CAD",
-     "high": 0,
-     "price": 1.0,
-     "bids": 0,
+     "high": 1.0,
+     "price": 2.0,
+     "bids": 1,
      "first_seen": "2026-12-19T07:51:21+00:00"
     },
     {
@@ -1764,9 +1644,9 @@
      "auctioneer": "Encore Auctions Inc",
      "closes": "2027-01-01T12:00:00",
      "currency": "CAD",
-     "high": 1.0,
-     "price": 2.0,
-     "bids": 1,
+     "high": 4.0,
+     "price": 5.0,
+     "bids": 2,
      "first_seen": "2026-12-19T07:51:21+00:00"
     },
     {
@@ -1779,9 +1659,9 @@
      "auctioneer": "Encore Auctions Inc",
      "closes": "2027-01-01T12:00:00",
      "currency": "CAD",
-     "high": 1.0,
-     "price": 2.0,
-     "bids": 1,
+     "high": 6.0,
+     "price": 7.0,
+     "bids": 2,
      "first_seen": "2026-12-19T07:51:21+00:00"
     },
     {
@@ -1796,7 +1676,7 @@
      "currency": "CAD",
      "high": 1.0,
      "price": 2.0,
-     "bids": 1,
+     "bids": 2,
      "first_seen": "2026-12-19T07:51:21+00:00"
     },
     {
@@ -2043,9 +1923,9 @@
      "auctioneer": "Encore Auctions Inc",
      "closes": "2027-01-01T12:00:00",
      "currency": "CAD",
-     "high": 1.0,
-     "price": 2.0,
-     "bids": 1,
+     "high": 5.0,
+     "price": 6.0,
+     "bids": 3,
      "first_seen": "2026-12-19T07:51:21+00:00"
     },
     {
@@ -2133,9 +2013,9 @@
      "auctioneer": "Encore Auctions Inc",
      "closes": "2027-01-01T12:00:00",
      "currency": "CAD",
-     "high": 4.0,
-     "price": 5.0,
-     "bids": 4,
+     "high": 6.0,
+     "price": 7.0,
+     "bids": 5,
      "first_seen": "2026-12-19T07:51:21+00:00"
     },
     {
@@ -2503,5 +2383,5 @@
    "error": ""
   }
  ],
- "updated": "2026-12-21T23:29:00+00:00"
+ "updated": "2026-12-22T04:03:55+00:00"
 }
