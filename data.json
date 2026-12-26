@@ -270,9 +270,9 @@
      "auctioneer": "Encore Auctions Inc",
      "closes": "2027-01-01T12:00:00",
      "currency": "CAD",
-     "high": 2.0,
-     "price": 3.0,
-     "bids": 2,
+     "high": 3.0,
+     "price": 4.0,
+     "bids": 3,
      "first_seen": "2026-12-26T00:36:15+00:00"
     },
     {
@@ -1110,9 +1110,9 @@
      "auctioneer": "Encore Auctions Inc",
      "closes": "2027-01-01T12:00:00",
      "currency": "CAD",
-     "high": 0,
-     "price": 1.0,
-     "bids": 0,
+     "high": 1.0,
+     "price": 2.0,
+     "bids": 1,
      "first_seen": "2026-12-23T09:51:55+00:00"
     },
     {
@@ -1155,9 +1155,9 @@
      "auctioneer": "Encore Auctions Inc",
      "closes": "2027-01-01T12:00:00",
      "currency": "CAD",
-     "high": 0,
-     "price": 1.0,
-     "bids": 0,
+     "high": 1.0,
+     "price": 2.0,
+     "bids": 1,
      "first_seen": "2026-12-24T21:08:31+00:00"
     },
     {
@@ -2379,9 +2379,9 @@
      "auctioneer": "Encore Auctions Inc",
      "closes": "2027-01-01T12:00:00",
      "currency": "CAD",
-     "high": 8.0,
-     "price": 9.0,
-     "bids": 8,
+     "high": 9.0,
+     "price": 10.0,
+     "bids": 9,
      "first_seen": "2026-12-20T22:08:12+00:00"
     },
     {
@@ -4029,9 +4029,9 @@
      "auctioneer": "Encore Auctions Inc",
      "closes": "2027-01-01T12:00:00",
      "currency": "CAD",
-     "high": 0,
-     "price": 1.0,
-     "bids": 0,
+     "high": 1.0,
+     "price": 2.0,
+     "bids": 1,
      "first_seen": "2026-12-25T07:49:20+00:00"
     },
     {
@@ -4479,6 +4479,21 @@
      "first_seen": "2026-12-19T07:51:21+00:00"
     },
     {
+     "id": "336816596",
+     "title": "LOGITECH MX MECHANICAL KEYBOARD - METAL",
+     "lot_number": "1661",
+     "url": "https://encoreauctions.hibid.com/lot/336816596/logitech-mx-mechanical-keyboard-metal",
+     "image": "https://cdn.hibid.com/img.axd?id=8485354814&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=e%2fKEusDlhRcSmgOeYQVZ0Rp2Z6%2bFt%2fQK&h=350&w=350",
+     "auction": "Canada's Largest Auction: New Year's Day Blockbuster!",
+     "auctioneer": "Encore Auctions Inc",
+     "closes": "2027-01-01T12:00:00",
+     "currency": "CAD",
+     "high": 60.0,
+     "price": 62.5,
+     "bids": 20,
+     "first_seen": "2026-12-26T13:43:33+00:00"
+    },
+    {
      "id": "336816623",
      "title": "LOGITECH G915 X WIRELESS GAMING KEYBOARD",
      "lot_number": "1688",
@@ -4689,6 +4704,21 @@
      "first_seen": "2026-12-25T15:21:01+00:00"
     },
     {
+     "id": "336821741",
+     "title": "ASSORTED DAMAGED/MISSING PARTS KEYBOARDS & MIC",
+     "lot_number": "6277",
+     "url": "https://encoreauctions.hibid.com/lot/336821741/assorted-damaged-missing-parts-keyboards-mic",
+     "image": "https://cdn.hibid.com/img.axd?id=8485413536&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=vIApHJfNlFIb9hI50BdhbfFUoOGWMX5q&h=350&w=350",
+     "auction": "Canada's Largest Auction: New Year's Day Blockbuster!",
+     "auctioneer": "Encore Auctions Inc",
+     "closes": "2027-01-01T12:00:00",
+     "currency": "CAD",
+     "high": 0,
+     "price": 1.0,
+     "bids": 0,
+     "first_seen": "2026-12-26T13:43:33+00:00"
+    },
+    {
      "id": "336822134",
      "title": "KECC MACBOOK AIR 13.6\" CASE + KEYBOARD COVER",
      "lot_number": "6671",
@@ -4792,6 +4822,21 @@
      "price": 2.0,
      "bids": 1,
      "first_seen": "2026-12-20T14:50:02+00:00"
+    },
+    {
+     "id": "336910682",
+     "title": "LOGITECH MK345 FULL-SIZE WIRELESS KEYBOARD & M",
+     "lot_number": "9686",
+     "url": "https://encoreauctions.hibid.com/lot/336910682/logitech-mk345-full-size-wireless-keyboard-m",
+     "image": "https://cdn.hibid.com/img.axd?id=8485750187&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=ulpO%2b3p2PkdFiB3cMrhY6PD91366FZ0g&h=350&w=350",
+     "auction": "Canada's Largest Auction: New Year's Day Blockbuster!",
+     "auctioneer": "Encore Auctions Inc",
+     "closes": "2027-01-01T12:00:00",
+     "currency": "CAD",
+     "high": 1.0,
+     "price": 2.0,
+     "bids": 1,
+     "first_seen": "2026-12-26T13:43:33+00:00"
     },
     {
      "id": "336910816",
@@ -4914,6 +4959,21 @@
      "first_seen": "2026-12-26T00:36:15+00:00"
     },
     {
+     "id": "337079485",
+     "title": "LOGITECH MK470 SLIM WIRELESS KEYBOARD & MOUSE",
+     "lot_number": "14053",
+     "url": "https://encoreauctions.hibid.com/lot/337079485/logitech-mk470-slim-wireless-keyboard-mouse",
+     "image": "https://cdn.hibid.com/img.axd?id=8486505687&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=7PXTEIKcfBrfAKxngpkcqezqR5xL01Ck&h=350&w=350",
+     "auction": "Canada's Largest Auction: New Year's Day Blockbuster!",
+     "auctioneer": "Encore Auctions Inc",
+     "closes": "2027-01-01T12:00:00",
+     "currency": "CAD",
+     "high": 0,
+     "price": 1.0,
+     "bids": 0,
+     "first_seen": "2026-12-22T11:28:07+00:00"
+    },
+    {
      "id": "337079494",
      "title": "LOGITECH POP ICON KEYS BLUETOOTH KEYBOARD GRAP",
      "lot_number": "14062",
@@ -4953,9 +5013,9 @@
      "auctioneer": "Encore Auctions Inc",
      "closes": "2027-01-01T12:00:00",
      "currency": "CAD",
-     "high": 1.0,
-     "price": 2.0,
-     "bids": 1,
+     "high": 2.0,
+     "price": 3.0,
+     "bids": 2,
      "first_seen": "2026-12-26T00:36:15+00:00"
     },
     {
@@ -5229,6 +5289,21 @@
      "first_seen": "2026-12-26T00:36:15+00:00"
     },
     {
+     "id": "337259325",
+     "title": "LOGITECH MX KEYS MINI WIRELESS KEYBOARD, PALE",
+     "lot_number": "23998",
+     "url": "https://encoreauctions.hibid.com/lot/337259325/logitech-mx-keys-mini-wireless-keyboard-pale",
+     "image": "https://cdn.hibid.com/img.axd?id=8487216910&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=XUwDYn88332pLeDRaSY3caJOH9m7u4r2&h=350&w=350",
+     "auction": "Canada's Largest Auction: New Year's Day Blockbuster!",
+     "auctioneer": "Encore Auctions Inc",
+     "closes": "2027-01-01T12:00:00",
+     "currency": "CAD",
+     "high": 0,
+     "price": 1.0,
+     "bids": 0,
+     "first_seen": "2026-12-26T13:43:33+00:00"
+    },
+    {
      "id": "337259358",
      "title": "APPLE MAGIC KEYBOARD FOR IPAD AIR 11-INCH - BL",
      "lot_number": "24031",
@@ -5286,6 +5361,21 @@
      "high": 1.0,
      "price": 2.0,
      "bids": 1,
+     "first_seen": "2026-12-24T21:08:31+00:00"
+    },
+    {
+     "id": "337443778",
+     "title": "NEXT LEVEL RACING F-GT PRO KEYBOARD/MOUSE TRAY",
+     "lot_number": "25018",
+     "url": "https://encoreauctions.hibid.com/lot/337443778/next-level-racing-f-gt-pro-keyboard-mouse-tray",
+     "image": "https://cdn.hibid.com/img.axd?id=8487933915&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=%2bR1V48lc3Y2wQEnNU%2fphFQGzG7r3CEHJ&h=350&w=350",
+     "auction": "Canada's Largest Auction: New Year's Day Blockbuster!",
+     "auctioneer": "Encore Auctions Inc",
+     "closes": "2027-01-01T12:00:00",
+     "currency": "CAD",
+     "high": 0,
+     "price": 1.0,
+     "bids": 0,
      "first_seen": "2026-12-24T21:08:31+00:00"
     },
     {
@@ -5424,6 +5514,21 @@
      "first_seen": "2026-12-25T07:49:20+00:00"
     },
     {
+     "id": "337502742",
+     "title": "LOGITECH MK320 WIRELESS KEYBOARD & MOUSE (FR)",
+     "lot_number": "30230",
+     "url": "https://encoreauctions.hibid.com/lot/337502742/logitech-mk320-wireless-keyboard-mouse-fr",
+     "image": "https://cdn.hibid.com/img.axd?id=8488185345&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=oAgNMDNZTqBanxGkG6E9hz01iNGBtxRt&h=350&w=350",
+     "auction": "Canada's Largest Auction: New Year's Day Blockbuster!",
+     "auctioneer": "Encore Auctions Inc",
+     "closes": "2027-01-01T12:00:00",
+     "currency": "CAD",
+     "high": 0,
+     "price": 1.0,
+     "bids": 0,
+     "first_seen": "2026-12-25T07:49:20+00:00"
+    },
+    {
      "id": "337502974",
      "title": "STEELSERIES APEX 3 TKL WHITE RGB KEYBOARD",
      "lot_number": "30462",
@@ -5512,6 +5617,21 @@
      "price": 1.0,
      "bids": 0,
      "first_seen": "2026-12-25T07:49:20+00:00"
+    },
+    {
+     "id": "337504984",
+     "title": "APPLE MAGIC KEYBOARD WITH TOUCH ID & NUMPAD",
+     "lot_number": "32025",
+     "url": "https://encoreauctions.hibid.com/lot/337504984/apple-magic-keyboard-with-touch-id-numpad",
+     "image": "https://cdn.hibid.com/img.axd?id=8488204661&wid=&rwl=false&p=&ext=&w=0&h=0&t=&lp=&c=true&wt=false&sz=MAX&checksum=JSJT9%2fSpNt%2fLRyG0EI5Rb%2fhf0NOWRVY6&h=350&w=350",
+     "auction": "Canada's Largest Auction: New Year's Day Blockbuster!",
+     "auctioneer": "Encore Auctions Inc",
+     "closes": "2027-01-01T12:00:00",
+     "currency": "CAD",
+     "high": 0,
+     "price": 1.0,
+     "bids": 0,
+     "first_seen": "2026-12-26T13:43:33+00:00"
     },
     {
      "id": "337505273",
@@ -5623,5 +5743,5 @@
    "error": ""
   }
  ],
- "updated": "2026-12-26T06:38:42+00:00"
+ "updated": "2026-12-26T13:43:33+00:00"
 }
